@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Pool care",
+    "slug": "pool-care",
+    "heading": "A regular service visit",
+    "introduction": "Choose recurring care, equipment checks or a seasonal visit according to how often the pool is used and who looks after it between appointments.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "First visit",
+    "slug": "first-visit",
+    "heading": "Getting ready for the first pool visit",
+    "introduction": "A short note about the pool, its surroundings and how we can reach it makes the first visit easier to plan.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "tell-us-about-the-pool",
+        "heading": "Tell us about the pool",
+        "body": "Share the finish, approximate size and current equipment if you know it."
+      },
+      {
+        "id": "plan-the-visit-around-your-gate",
+        "heading": "Plan the visit around your gate",
+        "body": "Let us know access hours, pet arrangements and when the pool is in regular use."
+      },
+      {
+        "id": "locate-the-maintenance-record",
+        "heading": "Locate the maintenance record",
+        "body": "If you keep a log, leave it available with the equipment model information and notes about recent service."
+      }
+    ]
+  },
+  "booking_action": "Arrange pool service",
+  "booking_nav": "Request a visit",
+  "paper": "#e9f8f5",
+  "ink": "#123b3d"
+}

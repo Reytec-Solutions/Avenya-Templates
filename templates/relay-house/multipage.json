@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Fault finding",
+    "slug": "fault-finding",
+    "heading": "Trace the fault",
+    "introduction": "Start with the symptoms and when they occur. We can plan diagnostic work and explain the next steps after assessment.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Questions",
+    "slug": "questions",
+    "heading": "Prepare for an electrical diagnostic visit",
+    "introduction": "Record what you noticed during ordinary use and leave checks inside equipment to the electrician.",
+    "style": "guide-qa",
+    "items": [
+      {
+        "id": "what-was-running",
+        "heading": "What was running?",
+        "body": "Tell us which appliance or room was in use and whether the breaker trips immediately or after a delay."
+      },
+      {
+        "id": "prepare-for-a-short-interruption",
+        "heading": "Prepare for a short interruption",
+        "body": "Keep the panel accessible and let us know if a medical device or workstation needs uninterrupted power."
+      },
+      {
+        "id": "keep-a-short-timeline",
+        "heading": "Keep a short timeline",
+        "body": "Write down when the issue first appeared and whether any recent work or appliance changes coincided with it."
+      }
+    ]
+  },
+  "booking_action": "Request a diagnostic visit",
+  "booking_nav": "Request a visit",
+  "paper": "#f4efff",
+  "ink": "#271740"
+}

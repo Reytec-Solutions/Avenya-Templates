@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Heater services",
+    "slug": "heater-services",
+    "heading": "Repair or replace?",
+    "introduction": "Compare diagnosis, replacement and installation planning with the existing heater, space and household demand in mind.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Replacement",
+    "slug": "replacement",
+    "heading": "Prepare for a water heater replacement",
+    "introduction": "Start with the model, available space and the times the household most often runs short of hot water.",
+    "style": "guide-quote",
+    "items": [
+      {
+        "id": "know-what-you-have",
+        "heading": "Know what you have",
+        "body": "Send the model label, a wide photo and a note on when hot water usually runs out."
+      },
+      {
+        "id": "find-a-practical-replacement",
+        "heading": "Find a practical replacement",
+        "body": "We discuss household demand, clearance and the installation window up front."
+      },
+      {
+        "id": "note-the-busiest-hour",
+        "heading": "Note the busiest hour",
+        "body": "Tell us when showers, laundry and kitchen use usually overlap so the visit can address the actual demand."
+      }
+    ]
+  },
+  "booking_action": "Request a heater visit",
+  "booking_nav": "Request a visit",
+  "paper": "#fff1e6",
+  "ink": "#552812"
+}

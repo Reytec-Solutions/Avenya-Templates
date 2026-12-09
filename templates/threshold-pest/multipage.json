@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Inspection services",
+    "slug": "inspection-services",
+    "heading": "Pest inspection services",
+    "introduction": "Start with an inspection of the affected area, then discuss entry points, treatment options and follow-up monitoring.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Preparation",
+    "slug": "preparation",
+    "heading": "Preparing for a pest inspection",
+    "introduction": "Note where signs appeared and when you saw them. A description or a photo from a safe distance is enough to start.",
+    "style": "guide-check",
+    "items": [
+      {
+        "id": "a-photo-helps",
+        "heading": "A photo helps",
+        "body": "If you can, share a photo of what you saw and note the room or exterior wall nearby."
+      },
+      {
+        "id": "prepare-for-the-inspection",
+        "heading": "Prepare for the inspection",
+        "body": "Mention pets, childcare spaces and areas we should review only with you present."
+      },
+      {
+        "id": "mention-pets-and-occupied-rooms",
+        "heading": "Mention pets and occupied rooms",
+        "body": "Let the inspector know who uses the space so access and follow-up advice can take them into account."
+      }
+    ]
+  },
+  "booking_action": "Book a pest inspection",
+  "booking_nav": "Request a visit",
+  "paper": "#f9f0d7",
+  "ink": "#38291a"
+}

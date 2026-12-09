@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Drain work",
+    "slug": "drain-work",
+    "heading": "Diagnose the line",
+    "introduction": "Camera inspection and drain tracing help narrow down recurring blockages before anyone commits to a larger repair.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Questions",
+    "slug": "questions",
+    "heading": "Questions before a drain camera visit",
+    "introduction": "Describe the pattern and the locations affected so the inspection can start in a useful place.",
+    "style": "guide-qa",
+    "items": [
+      {
+        "id": "when-a-clog-keeps-coming-back",
+        "heading": "When a clog keeps coming back",
+        "body": "Tell us which fixtures back up together and whether a previous crew left any footage."
+      },
+      {
+        "id": "what-you-receive",
+        "heading": "What you receive",
+        "body": "Ask for footage, a plain-language finding and a next step based on the segment we could reach."
+      },
+      {
+        "id": "keep-earlier-inspection-records",
+        "heading": "Keep earlier inspection records",
+        "body": "If the line has been examined before, bring the location notes or recording so we can compare the same stretch."
+      }
+    ]
+  },
+  "booking_action": "Schedule a camera visit",
+  "booking_nav": "Request a visit",
+  "paper": "#f4efdf",
+  "ink": "#241e19"
+}

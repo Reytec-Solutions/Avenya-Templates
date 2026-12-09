@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Cooling services",
+    "slug": "cooling-services",
+    "heading": "Cooling services",
+    "introduction": "Describe the cooling problem and select a repair, assessment or maintenance visit that suits the symptoms.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "While you wait",
+    "slug": "while-you-wait",
+    "heading": "Before an AC repair visit",
+    "introduction": "Share the timing, the rooms affected and how the team can reach the system.",
+    "style": "guide-check",
+    "items": [
+      {
+        "id": "while-you-wait",
+        "heading": "While you wait",
+        "body": "Share whether the unit runs, whether air moves at the vents and when cooling last worked."
+      },
+      {
+        "id": "make-space-outside",
+        "heading": "Make space outside",
+        "body": "Clear the route to outdoor equipment and mention gates, pets or rooftop access."
+      },
+      {
+        "id": "mention-the-last-service-visit",
+        "heading": "Mention the last service visit",
+        "body": "A previous invoice or maintenance note can help the technician understand the system’s recent history."
+      }
+    ]
+  },
+  "booking_action": "Request AC repair",
+  "booking_nav": "Call the desk",
+  "paper": "#fff7ee",
+  "ink": "#41201c"
+}

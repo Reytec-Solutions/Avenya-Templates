@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Tree services",
+    "slug": "tree-services",
+    "heading": "Tree care services",
+    "introduction": "Arrange assessment, pruning and ongoing tree care around the tree’s location, use of the surrounding space and longer-term growth.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "The walkthrough",
+    "slug": "the-walkthrough",
+    "heading": "Preparing for an arborist walkthrough",
+    "introduction": "Describe the concern from ground level and include the wider setting around the tree.",
+    "style": "guide-essay",
+    "items": [
+      {
+        "id": "show-us-the-complete-tree",
+        "heading": "Show us the complete tree",
+        "body": "Photos from a distance help us see surrounding structures and access limits."
+      },
+      {
+        "id": "talk-through-the-next-season",
+        "heading": "Talk through the next season",
+        "body": "We explain what can be done now and what is better observed over time."
+      },
+      {
+        "id": "check-the-boundary",
+        "heading": "Check the boundary",
+        "body": "Mention shared boundaries, neighbouring access and any records about the tree that the arborist should review."
+      }
+    ]
+  },
+  "booking_action": "Request an arborist visit",
+  "booking_nav": "Request a visit",
+  "paper": "#f1f0e2",
+  "ink": "#223425"
+}

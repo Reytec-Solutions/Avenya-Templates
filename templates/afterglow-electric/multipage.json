@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Lighting services",
+    "slug": "lighting-services",
+    "heading": "Light by use",
+    "introduction": "We look at the light where you read, cook and wind down, then plan the fittings and controls for those particular tasks.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "A walkthrough",
+    "slug": "a-walkthrough",
+    "heading": "Before the lighting walkthrough",
+    "introduction": "Bring a room that feels too bright, too dim or awkward to use. We’ll look at it together from the places you sit and work.",
+    "style": "guide-essay",
+    "items": [
+      {
+        "id": "bring-a-room-that-feels-wrong",
+        "heading": "Bring a room that feels wrong",
+        "body": "Show us where you read, cook or host and which existing light feels too harsh."
+      },
+      {
+        "id": "from-plan-to-switch-on",
+        "heading": "From plan to switch-on",
+        "body": "We walk through placement, finish samples and control positions before installation day."
+      },
+      {
+        "id": "show-us-the-controls-you-reach-for",
+        "heading": "Show us the controls you reach for",
+        "body": "Point out the switches you use when entering, leaving and moving between rooms."
+      }
+    ]
+  },
+  "booking_action": "Walk through your lighting",
+  "booking_nav": "Request a visit",
+  "paper": "#f4e9d9",
+  "ink": "#37251b"
+}

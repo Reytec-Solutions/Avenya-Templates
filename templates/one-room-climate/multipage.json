@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Ductless services",
+    "slug": "ductless-services",
+    "heading": "Design the room system",
+    "introduction": "Explore options for one room or a small zone, including indoor unit placement, routing and seasonal care.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "Placement",
+    "slug": "placement",
+    "heading": "Choosing a location for a ductless unit",
+    "introduction": "Describe where people sit and sleep and which walls or views you want to keep clear.",
+    "style": "guide-quote",
+    "items": [
+      {
+        "id": "show-us-how-you-use-the-room",
+        "heading": "Show us how you use the room",
+        "body": "A floor sketch and a note about computers, exercise equipment or afternoon sun help narrow the options."
+      },
+      {
+        "id": "agree-on-the-visible-details",
+        "heading": "Agree on the visible details",
+        "body": "We discuss line cover, drainage and indoor unit placement before installation."
+      },
+      {
+        "id": "show-the-furniture-plan",
+        "heading": "Show the furniture plan",
+        "body": "Mark tall storage, beds and desks, including anything you plan to move after installation."
+      }
+    ]
+  },
+  "booking_action": "Plan a ductless visit",
+  "booking_nav": "Request a visit",
+  "paper": "#fbf1ed",
+  "ink": "#48202a"
+}

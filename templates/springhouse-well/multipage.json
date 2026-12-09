@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Well services",
+    "slug": "well-services",
+    "heading": "Your private supply",
+    "introduction": "Explore pump, pressure and filtration service around the pattern you notice at taps and the history of the well system.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "Before a visit",
+    "slug": "before-a-visit",
+    "heading": "Before a well service visit",
+    "introduction": "A few ordinary observations about pressure and supply help the team prepare for a rural service call.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "what-does-the-pressure-do",
+        "heading": "What does the pressure do?",
+        "body": "Mention whether it falls at every tap, changes after heavy use or comes back after the pump runs."
+      },
+      {
+        "id": "make-the-system-easy-to-find",
+        "heading": "Make the system easy to find",
+        "body": "A photo of the tank, pump controls and filter labels helps us prepare for a rural visit."
+      },
+      {
+        "id": "bring-the-well-record",
+        "heading": "Bring the well record",
+        "body": "If you have the well log, pump record or last service invoice, make it available for the visit."
+      }
+    ]
+  },
+  "booking_action": "Book a well visit",
+  "booking_nav": "Request a visit",
+  "paper": "#f4f2e5",
+  "ink": "#203729"
+}

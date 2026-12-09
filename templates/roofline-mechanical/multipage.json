@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Rooftop units",
+    "slug": "rooftop-units",
+    "heading": "Rooftop service scope",
+    "introduction": "Plan rooftop unit surveys, scheduled maintenance and repairs with roof access and tenant operating hours in view.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Roof access",
+    "slug": "roof-access",
+    "heading": "Organizing access for a rooftop survey",
+    "introduction": "Use the building’s access arrangements and maintenance records to prepare the survey brief.",
+    "style": "guide-matrix",
+    "items": [
+      {
+        "id": "before-we-go-up",
+        "heading": "Before we go up",
+        "body": "Send site contacts, roof hatch details and a list of the suites with complaints."
+      },
+      {
+        "id": "after-we-come-down",
+        "heading": "After we come down",
+        "body": "Receive findings by equipment ID, including any item that may need a follow-up visit."
+      },
+      {
+        "id": "match-the-unit-to-its-space",
+        "heading": "Match the unit to its space",
+        "body": "Share the unit schedule or asset list if one exists, especially where several tenants share a roof."
+      }
+    ]
+  },
+  "booking_action": "Arrange a rooftop survey",
+  "booking_nav": "Request a visit",
+  "paper": "#efefed",
+  "ink": "#222623"
+}

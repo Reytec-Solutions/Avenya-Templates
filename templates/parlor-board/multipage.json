@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Board support",
+    "slug": "board-support",
+    "heading": "Support for the board",
+    "introduction": "Organize board approvals, common-area work and resident communications against the same set of decisions.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Shared work",
+    "slug": "shared-work",
+    "heading": "Before the board walkthrough",
+    "introduction": "Identify the issue, the decision the board needs to make and who will communicate it to residents.",
+    "style": "guide-essay",
+    "items": [
+      {
+        "id": "what-needs-a-decision",
+        "heading": "What needs a decision?",
+        "body": "Share the maintenance concern, the next meeting date and any documents already available."
+      },
+      {
+        "id": "what-residents-need-to-know",
+        "heading": "What residents need to know",
+        "body": "We help plan access, affected spaces and timing ahead of work."
+      },
+      {
+        "id": "bring-the-decision-date",
+        "heading": "Bring the decision date",
+        "body": "Include the next board meeting and any notice period that affects when shared work can start."
+      }
+    ]
+  },
+  "booking_action": "Arrange a board walkthrough",
+  "booking_nav": "Request a visit",
+  "paper": "#f7f1e4",
+  "ink": "#3d2c22"
+}

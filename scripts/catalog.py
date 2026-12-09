@@ -69,14 +69,14 @@ def source_templates():
 
 
 
-def screenshot_metadata(template):
+def screenshot_metadata(template, folder="previews"):
     from PIL import Image
 
     slug = template["id"]
-    thumbnail = f"previews/{slug}.webp"
+    thumbnail = f"{folder}/{slug}.webp"
     screenshots = []
     for device, expected_width, viewport_height in (("desktop", 1280, 900), ("mobile", 390, 844)):
-        path = f"previews/{slug}/{device}.webp"
+        path = f"{folder}/{slug}/{device}.webp"
         with Image.open(ROOT / path, formats=["WEBP"]) as image:
             width, height = image.size
             require(
@@ -110,7 +110,9 @@ def verify_preview_catalog(entries, *, refresh=False):
             )
         expected_paths.add(ROOT / metadata["thumbnail"])
         expected_paths.update(ROOT / shot["path"] for shot in metadata["screenshots"])
-    require(set((ROOT / "previews").rglob("*.webp")) == expected_paths, "Preview files disagree with catalog")
+    legacy_files = {path for path in (ROOT / "previews").rglob("*.webp")
+                    if path.relative_to(ROOT / "previews").parts[0] != "multipage"}
+    require(legacy_files == expected_paths, "Single-page preview files disagree with catalog")
     print(f"PASS {len(entries)} thumbnails and {2 * len(entries)} full-page screenshots")
 
 
@@ -142,6 +144,8 @@ def package_sources(templates, foundation):
     from fieldflow.website_version_package import export_package
 
     (ROOT / "packages").mkdir(exist_ok=True)
+    catalog_path = ROOT / "catalog.json"
+    previous = {entry["id"]: entry for entry in read_json(catalog_path)["templates"]} if catalog_path.exists() else {}
     entries = []
     for meta, folder in templates:
         photo = (folder / "hero.webp").read_bytes()
@@ -163,6 +167,7 @@ def package_sources(templates, foundation):
             "package": package,
             "sha256": digest(raw),
             **screenshot_metadata(meta),
+            **({"multipage": previous[slug]["multipage"]} if "multipage" in previous.get(slug, {}) else {}),
         })
     catalog = {"schema_version": 1, "templates": entries}
     (ROOT / "catalog.json").write_text(json_text(catalog), encoding="utf-8")

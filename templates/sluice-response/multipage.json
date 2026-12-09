@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Services",
+    "slug": "services",
+    "heading": "Dispatch services",
+    "introduction": "Request help with active leaks, drainage problems and the repair work that follows. Start with the area affected and the best callback number.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "Before we arrive",
+    "slug": "before-we-arrive",
+    "heading": "What to tell the callout desk",
+    "introduction": "Describe what you can see from a safe position, including the room, timing and any access restrictions.",
+    "style": "guide-check",
+    "items": [
+      {
+        "id": "before-the-van-arrives",
+        "heading": "Before the van arrives",
+        "body": "If you can safely reach the shutoff, close it and keep clear of water near electrical equipment."
+      },
+      {
+        "id": "what-to-share-with-dispatch",
+        "heading": "What to share with dispatch",
+        "body": "Tell us which rooms are affected, when the water started and whether the building shutoff is accessible."
+      },
+      {
+        "id": "identify-the-property-contact",
+        "heading": "Identify the property contact",
+        "body": "Let dispatch know whether a landlord, caretaker or other keyholder needs to be involved in arranging entry."
+      }
+    ]
+  },
+  "booking_action": "Request a callout",
+  "booking_nav": "Call the desk",
+  "paper": "#faf4e5",
+  "ink": "#1b201d"
+}
