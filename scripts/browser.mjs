@@ -150,17 +150,18 @@ if (!values["prepare-only"]) {
       // Encode the actual browser screenshots, not the design reference artwork.
       const { spawnSync } = await import("node:child_process");
       mkdirSync(path.join(root, "previews"), { recursive: true });
-      for (const { id, thumbnail } of templates) {
+      function encodePreview(source, output, options) {
         const conversion = spawnSync("cwebp", [
-          "-quiet", "-q", "84", "-resize", "768", "480",
-          path.join(shots, id + "-thumbnail.png"), "-o", path.join(root, thumbnail),
+          "-quiet", ...options, path.join(shots, source), "-o", path.join(root, output),
         ], { stdio: "inherit" });
         assert.equal(conversion.status, 0, "cwebp failed (install WebP tools to update previews)");
       }
-    } else {
-      for (const { thumbnail } of templates) {
-        const bytes = readFileSync(path.join(root, thumbnail));
-        assert.equal(bytes.subarray(8, 12).toString(), "WEBP", thumbnail);
+      for (const { id, thumbnail } of templates) {
+        encodePreview(id + "-thumbnail.png", thumbnail, ["-q", "84", "-resize", "768", "480"]);
+        mkdirSync(path.join(root, "previews", id), { recursive: true });
+        for (const device of ["desktop", "mobile"]) {
+          encodePreview(`${id}-${device}.png`, `previews/${id}/${device}.webp`, ["-q", "83"]);
+        }
       }
     }
     console.log(`PASS ${templates.length * sizes.length} responsive views, ${anchors} working anchor links, ${disclosures} disclosure interactions, zero external requests`);

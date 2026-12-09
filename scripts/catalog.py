@@ -68,6 +68,64 @@ def source_templates():
     return sorted(templates, key=lambda item: (GROUPS.index(item[0]["group"]), item[0]["name"].casefold()))
 
 
+
+def screenshot_metadata(template):
+    from PIL import Image
+
+    slug = template["id"]
+    thumbnail = f"previews/{slug}.webp"
+    screenshots = []
+    for device, expected_width, viewport_height in (("desktop", 1280, 900), ("mobile", 390, 844)):
+        path = f"previews/{slug}/{device}.webp"
+        with Image.open(ROOT / path, formats=["WEBP"]) as image:
+            width, height = image.size
+            require(
+                image.n_frames == 1 and width == expected_width and height > viewport_height,
+                f"{slug}: Invalid full-page {device} screenshot",
+            )
+            image.load()
+        screenshots.append({
+            "device": device,
+            "path": path,
+            "width": width,
+            "height": height,
+            "alt": f"{template['name']} website, full {device} page",
+        })
+    with Image.open(ROOT / thumbnail, formats=["WEBP"]) as image:
+        require(image.n_frames == 1 and image.size == (768, 480), f"{slug}: Invalid thumbnail")
+        image.load()
+    return {"thumbnail": thumbnail, "screenshots": screenshots}
+
+
+def verify_preview_catalog(entries, *, refresh=False):
+    expected_paths = set()
+    for entry in entries:
+        metadata = screenshot_metadata(entry)
+        if refresh:
+            entry.update(metadata)
+        else:
+            require(
+                all(entry.get(key) == value for key, value in metadata.items()),
+                f"{entry['id']}: Preview metadata differs. Run scripts/catalog.py refresh-previews.",
+            )
+        expected_paths.add(ROOT / metadata["thumbnail"])
+        expected_paths.update(ROOT / shot["path"] for shot in metadata["screenshots"])
+    require(set((ROOT / "previews").rglob("*.webp")) == expected_paths, "Preview files disagree with catalog")
+    print(f"PASS {len(entries)} thumbnails and {2 * len(entries)} full-page screenshots")
+
+
+def refresh_previews(templates):
+    path = ROOT / "catalog.json"
+    catalog = read_json(path)
+    entries = catalog["templates"]
+    require(
+        [entry["id"] for entry in entries] == [meta["id"] for meta, _ in templates],
+        "Catalog entries disagree with the source templates. Build the catalog first.",
+    )
+    verify_preview_catalog(entries, refresh=True)
+    path.write_text(json_text(catalog), encoding="utf-8")
+
+
 def reproducible_zip(raw):
     """Keep the native export members and compression, with a fixed ZIP timestamp."""
     buffer = BytesIO()
@@ -104,7 +162,7 @@ def package_sources(templates, foundation):
             **meta,
             "package": package,
             "sha256": digest(raw),
-            "thumbnail": f"previews/{slug}.webp",
+            **screenshot_metadata(meta),
         })
     catalog = {"schema_version": 1, "templates": entries}
     (ROOT / "catalog.json").write_text(json_text(catalog), encoding="utf-8")
@@ -124,7 +182,11 @@ def verify_products(templates, foundation, fieldflow, render_dir):
         and catalog["schema_version"] == 1, "Invalid catalog schema",
     )
     entries = catalog["templates"]
-    require(len(entries) == len(templates), "Catalog count disagrees with source")
+    require(
+        [entry["id"] for entry in entries] == [meta["id"] for meta, _ in templates],
+        "Catalog entries disagree with the source templates",
+    )
+    verify_preview_catalog(entries)
     require(len({entry["sha256"] for entry in entries}) == 30, "Duplicate package contents")
     require(set((ROOT / "packages").glob("*.zip")) == {ROOT / f"packages/{meta['id']}.zip" for meta, _ in templates}, "Package files disagree with catalog")
 
@@ -143,7 +205,6 @@ def verify_products(templates, foundation, fieldflow, render_dir):
                 slug = meta["id"]
                 require(all(entry[key] == value for key, value in meta.items()), f"{slug}: Catalog metadata drift")
                 require(entry["package"] == f"packages/{slug}.zip", f"{slug}: Incorrect package path")
-                require(entry["thumbnail"] == f"previews/{slug}.webp", f"{slug}: Incorrect thumbnail path")
                 raw = (ROOT / entry["package"]).read_bytes()
                 require(digest(raw) == entry["sha256"], f"{slug}: SHA-256 mismatch")
                 manifest, source, assets = read_package(raw)
@@ -230,13 +291,18 @@ def verify_products(templates, foundation, fieldflow, render_dir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("build", "check"))
-    parser.add_argument("--fieldflow", type=Path, required=True, help="Checkout with installed compiler dependencies")
+    parser.add_argument("command", choices=("build", "check", "refresh-previews"))
+    parser.add_argument("--fieldflow", type=Path, help="Checkout with installed compiler dependencies")
     parser.add_argument("--render-dir", type=Path, help="Write temporary artifacts for browser QA")
     args = parser.parse_args()
+    templates = source_templates()
+    if args.command == "refresh-previews":
+        refresh_previews(templates)
+        return
+    if args.fieldflow is None:
+        parser.error("--fieldflow is required for build and check")
     fieldflow = args.fieldflow.resolve()
     load_fieldflow(fieldflow)
-    templates = source_templates()
     foundation = (ROOT / "templates/foundation.css").read_text(encoding="utf-8")
     if args.command == "build":
         package_sources(templates, foundation)

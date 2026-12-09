@@ -9,7 +9,23 @@
       "group": "Plumbing",
       "package": "packages/clay-and-copper.zip",
       "sha256": "e04e21d34affaf822c054aac59609ad55017a9e520900aab6e8c217b44c7944a",
-      "thumbnail": "previews/clay-and-copper.webp"
+      "thumbnail": "previews/clay-and-copper.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/clay-and-copper/desktop.webp",
+          "width": 1280,
+          "height": 3154,
+          "alt": "Clay & Copper website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/clay-and-copper/mobile.webp",
+          "width": 390,
+          "height": 2912,
+          "alt": "Clay & Copper website, full mobile page"
+        }
+      ]
     },
     {
       "id": "ember-cylinder",
@@ -19,7 +35,23 @@
       "group": "Plumbing",
       "package": "packages/ember-cylinder.zip",
       "sha256": "2623c5ed4b4d2c5c1e498afe0f9944af08845e44b67bb9af64e57473e94a4ce2",
-      "thumbnail": "previews/ember-cylinder.webp"
+      "thumbnail": "previews/ember-cylinder.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/ember-cylinder/desktop.webp",
+          "width": 1280,
+          "height": 2807,
+          "alt": "Ember Cylinder website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/ember-cylinder/mobile.webp",
+          "width": 390,
+          "height": 2872,
+          "alt": "Ember Cylinder website, full mobile page"
+        }
+      ]
     },
     {
       "id": "line-scope",
@@ -29,7 +61,23 @@
       "group": "Plumbing",
       "package": "packages/line-scope.zip",
       "sha256": "66cfea2385a95f78951767d0d286ea69419ff291c068d34223ff06a3879edb08",
-      "thumbnail": "previews/line-scope.webp"
+      "thumbnail": "previews/line-scope.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/line-scope/desktop.webp",
+          "width": 1280,
+          "height": 2646,
+          "alt": "Line Scope website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/line-scope/mobile.webp",
+          "width": 390,
+          "height": 2868,
+          "alt": "Line Scope website, full mobile page"
+        }
+      ]
     },
     {
       "id": "rivet-waterworks",
@@ -39,7 +87,23 @@
       "group": "Plumbing",
       "package": "packages/rivet-waterworks.zip",
       "sha256": "f089e8f0f167cc0d06476796facb3129f92842bb7dbb994e0c5b29824e058dc0",
-      "thumbnail": "previews/rivet-waterworks.webp"
+      "thumbnail": "previews/rivet-waterworks.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/rivet-waterworks/desktop.webp",
+          "width": 1280,
+          "height": 2694,
+          "alt": "Rivet Waterworks website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/rivet-waterworks/mobile.webp",
+          "width": 390,
+          "height": 2831,
+          "alt": "Rivet Waterworks website, full mobile page"
+        }
+      ]
     },
     {
       "id": "sluice-response",
@@ -49,7 +113,23 @@
       "group": "Plumbing",
       "package": "packages/sluice-response.zip",
       "sha256": "5bf21378ba836e51815014b466a9078a86209856c7a5ffb4636ccc9afc1e6f02",
-      "thumbnail": "previews/sluice-response.webp"
+      "thumbnail": "previews/sluice-response.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/sluice-response/desktop.webp",
+          "width": 1280,
+          "height": 2398,
+          "alt": "Sluice Response website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/sluice-response/mobile.webp",
+          "width": 390,
+          "height": 2752,
+          "alt": "Sluice Response website, full mobile page"
+        }
+      ]
     },
     {
       "id": "springhouse-well",
@@ -59,7 +139,23 @@
       "group": "Plumbing",
       "package": "packages/springhouse-well.zip",
       "sha256": "0413ec14cd4e6c100d009db90000a790d7028fa8e3fbbb89b3d6254419fbe628",
-      "thumbnail": "previews/springhouse-well.webp"
+      "thumbnail": "previews/springhouse-well.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/springhouse-well/desktop.webp",
+          "width": 1280,
+          "height": 2542,
+          "alt": "Springhouse Well website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/springhouse-well/mobile.webp",
+          "width": 390,
+          "height": 2968,
+          "alt": "Springhouse Well website, full mobile page"
+        }
+      ]
     },
     {
       "id": "afterglow-electric",
@@ -69,7 +165,23 @@
       "group": "Electrical",
       "package": "packages/afterglow-electric.zip",
       "sha256": "39f217a52ef38b582e267317d9a202e28f9ec2af04db66cc30d2aa8239228dc1",
-      "thumbnail": "previews/afterglow-electric.webp"
+      "thumbnail": "previews/afterglow-electric.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/afterglow-electric/desktop.webp",
+          "width": 1280,
+          "height": 2735,
+          "alt": "Afterglow Electric website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/afterglow-electric/mobile.webp",
+          "width": 390,
+          "height": 2864,
+          "alt": "Afterglow Electric website, full mobile page"
+        }
+      ]
     },
     {
       "id": "circuit-foundry",
@@ -79,7 +191,23 @@
       "group": "Electrical",
       "package": "packages/circuit-foundry.zip",
       "sha256": "13897a0ba129f0f1e68fc57a33221647094ff3531455b9713d96e5cd17212cef",
-      "thumbnail": "previews/circuit-foundry.webp"
+      "thumbnail": "previews/circuit-foundry.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/circuit-foundry/desktop.webp",
+          "width": 1280,
+          "height": 2646,
+          "alt": "Circuit Foundry website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/circuit-foundry/mobile.webp",
+          "width": 390,
+          "height": 2999,
+          "alt": "Circuit Foundry website, full mobile page"
+        }
+      ]
     },
     {
       "id": "daybreak-array",
@@ -89,7 +217,23 @@
       "group": "Electrical",
       "package": "packages/daybreak-array.zip",
       "sha256": "adb99f4f01bb63f5139f1454e0fde7c54e2438170d27c3ee004975d525e01802",
-      "thumbnail": "previews/daybreak-array.webp"
+      "thumbnail": "previews/daybreak-array.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/daybreak-array/desktop.webp",
+          "width": 1280,
+          "height": 2504,
+          "alt": "Daybreak Array website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/daybreak-array/mobile.webp",
+          "width": 390,
+          "height": 2907,
+          "alt": "Daybreak Array website, full mobile page"
+        }
+      ]
     },
     {
       "id": "kerb-current",
@@ -99,7 +243,23 @@
       "group": "Electrical",
       "package": "packages/kerb-current.zip",
       "sha256": "4e5709b8a00d4d8d1666ae21c58cdf1a8e6d5be827b1e2ca843e052993c9535b",
-      "thumbnail": "previews/kerb-current.webp"
+      "thumbnail": "previews/kerb-current.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/kerb-current/desktop.webp",
+          "width": 1280,
+          "height": 2445,
+          "alt": "Kerb Current website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/kerb-current/mobile.webp",
+          "width": 390,
+          "height": 2682,
+          "alt": "Kerb Current website, full mobile page"
+        }
+      ]
     },
     {
       "id": "lowbeam-outdoors",
@@ -109,7 +269,23 @@
       "group": "Electrical",
       "package": "packages/lowbeam-outdoors.zip",
       "sha256": "478f80713eee124496fcf4a54f20973ee02e8a631c176f6e6a078d276d54649e",
-      "thumbnail": "previews/lowbeam-outdoors.webp"
+      "thumbnail": "previews/lowbeam-outdoors.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/lowbeam-outdoors/desktop.webp",
+          "width": 1280,
+          "height": 2670,
+          "alt": "Lowbeam Outdoors website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/lowbeam-outdoors/mobile.webp",
+          "width": 390,
+          "height": 2842,
+          "alt": "Lowbeam Outdoors website, full mobile page"
+        }
+      ]
     },
     {
       "id": "relay-house",
@@ -119,7 +295,23 @@
       "group": "Electrical",
       "package": "packages/relay-house.zip",
       "sha256": "5f634d5c836c98eb0f475a3face0fbeaa026d5f7d2828ac726a0f0ed2f92b9ed",
-      "thumbnail": "previews/relay-house.webp"
+      "thumbnail": "previews/relay-house.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/relay-house/desktop.webp",
+          "width": 1280,
+          "height": 2565,
+          "alt": "Relay House website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/relay-house/mobile.webp",
+          "width": 390,
+          "height": 2766,
+          "alt": "Relay House website, full mobile page"
+        }
+      ]
     },
     {
       "id": "filter-ledger",
@@ -129,7 +321,23 @@
       "group": "HVAC",
       "package": "packages/filter-ledger.zip",
       "sha256": "85aa3981cd3d33a3552c3799d9f15929165f1580952c73a0784b9c558b4528d1",
-      "thumbnail": "previews/filter-ledger.webp"
+      "thumbnail": "previews/filter-ledger.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/filter-ledger/desktop.webp",
+          "width": 1280,
+          "height": 2592,
+          "alt": "Filter Ledger website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/filter-ledger/mobile.webp",
+          "width": 390,
+          "height": 2910,
+          "alt": "Filter Ledger website, full mobile page"
+        }
+      ]
     },
     {
       "id": "north-window-heat",
@@ -139,7 +347,23 @@
       "group": "HVAC",
       "package": "packages/north-window-heat.zip",
       "sha256": "ec26bbf76a20d93321139ad2a950c32e526091bb4d971c7712ecbd6a83f3fdaf",
-      "thumbnail": "previews/north-window-heat.webp"
+      "thumbnail": "previews/north-window-heat.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/north-window-heat/desktop.webp",
+          "width": 1280,
+          "height": 3203,
+          "alt": "North Window Heat website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/north-window-heat/mobile.webp",
+          "width": 390,
+          "height": 2889,
+          "alt": "North Window Heat website, full mobile page"
+        }
+      ]
     },
     {
       "id": "one-room-climate",
@@ -149,7 +373,23 @@
       "group": "HVAC",
       "package": "packages/one-room-climate.zip",
       "sha256": "858cf3f73a08d107787cb13d0b29a744fbd20e664916f775781ca08bc70c8ec3",
-      "thumbnail": "previews/one-room-climate.webp"
+      "thumbnail": "previews/one-room-climate.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/one-room-climate/desktop.webp",
+          "width": 1280,
+          "height": 2618,
+          "alt": "One Room Climate website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/one-room-climate/mobile.webp",
+          "width": 390,
+          "height": 3102,
+          "alt": "One Room Climate website, full mobile page"
+        }
+      ]
     },
     {
       "id": "roofline-mechanical",
@@ -159,7 +399,23 @@
       "group": "HVAC",
       "package": "packages/roofline-mechanical.zip",
       "sha256": "588059fbadd476272bf16bb2cb7e4f6fd4c55b574b757af3f96a6a7f3586d41e",
-      "thumbnail": "previews/roofline-mechanical.webp"
+      "thumbnail": "previews/roofline-mechanical.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/roofline-mechanical/desktop.webp",
+          "width": 1280,
+          "height": 2610,
+          "alt": "Roofline Mechanical website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/roofline-mechanical/mobile.webp",
+          "width": 390,
+          "height": 2873,
+          "alt": "Roofline Mechanical website, full mobile page"
+        }
+      ]
     },
     {
       "id": "still-air-home",
@@ -169,7 +425,23 @@
       "group": "HVAC",
       "package": "packages/still-air-home.zip",
       "sha256": "14f7898503bebe9f6e5a56f81d5276f8e342d13d855929a3e7610e275c46c8f5",
-      "thumbnail": "previews/still-air-home.webp"
+      "thumbnail": "previews/still-air-home.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/still-air-home/desktop.webp",
+          "width": 1280,
+          "height": 2688,
+          "alt": "Still Air Home website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/still-air-home/mobile.webp",
+          "width": 390,
+          "height": 2798,
+          "alt": "Still Air Home website, full mobile page"
+        }
+      ]
     },
     {
       "id": "sundown-cooling",
@@ -179,7 +451,23 @@
       "group": "HVAC",
       "package": "packages/sundown-cooling.zip",
       "sha256": "428e64fbe82228d8a8819964500de0adc7d099581903f56bdaff7377ef5a93c7",
-      "thumbnail": "previews/sundown-cooling.webp"
+      "thumbnail": "previews/sundown-cooling.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/sundown-cooling/desktop.webp",
+          "width": 1280,
+          "height": 2382,
+          "alt": "Sundown Cooling website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/sundown-cooling/mobile.webp",
+          "width": 390,
+          "height": 2750,
+          "alt": "Sundown Cooling website, full mobile page"
+        }
+      ]
     },
     {
       "id": "between-keys",
@@ -189,7 +477,23 @@
       "group": "Property Management",
       "package": "packages/between-keys.zip",
       "sha256": "6e39912b3d5877db1bb5c742cae1af0c9099009fca838d724b5753bdf21cf6c5",
-      "thumbnail": "previews/between-keys.webp"
+      "thumbnail": "previews/between-keys.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/between-keys/desktop.webp",
+          "width": 1280,
+          "height": 2308,
+          "alt": "Between Keys website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/between-keys/mobile.webp",
+          "width": 390,
+          "height": 2812,
+          "alt": "Between Keys website, full mobile page"
+        }
+      ]
     },
     {
       "id": "courtyard-desk",
@@ -199,7 +503,23 @@
       "group": "Property Management",
       "package": "packages/courtyard-desk.zip",
       "sha256": "0ed3f2ec0c03c7735a4858929e87acbb6f82a0ab744ea6628a6a3c8950a44960",
-      "thumbnail": "previews/courtyard-desk.webp"
+      "thumbnail": "previews/courtyard-desk.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/courtyard-desk/desktop.webp",
+          "width": 1280,
+          "height": 2550,
+          "alt": "Courtyard Desk website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/courtyard-desk/mobile.webp",
+          "width": 390,
+          "height": 2888,
+          "alt": "Courtyard Desk website, full mobile page"
+        }
+      ]
     },
     {
       "id": "parlor-board",
@@ -209,7 +529,23 @@
       "group": "Property Management",
       "package": "packages/parlor-board.zip",
       "sha256": "8fedd51352ee6ec964d412317592654cd0bb36dcc6d2d16ea72263a77675f154",
-      "thumbnail": "previews/parlor-board.webp"
+      "thumbnail": "previews/parlor-board.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/parlor-board/desktop.webp",
+          "width": 1280,
+          "height": 2742,
+          "alt": "Parlor Board website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/parlor-board/mobile.webp",
+          "width": 390,
+          "height": 2948,
+          "alt": "Parlor Board website, full mobile page"
+        }
+      ]
     },
     {
       "id": "rowhouse-ledger",
@@ -219,7 +555,23 @@
       "group": "Property Management",
       "package": "packages/rowhouse-ledger.zip",
       "sha256": "5b6f26b202cc358a98ddca78be7c8ff17c6d9e2e8b0423a6946409c2e71bd86e",
-      "thumbnail": "previews/rowhouse-ledger.webp"
+      "thumbnail": "previews/rowhouse-ledger.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/rowhouse-ledger/desktop.webp",
+          "width": 1280,
+          "height": 2668,
+          "alt": "Rowhouse Ledger website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/rowhouse-ledger/mobile.webp",
+          "width": 390,
+          "height": 2971,
+          "alt": "Rowhouse Ledger website, full mobile page"
+        }
+      ]
     },
     {
       "id": "tidekey-stays",
@@ -229,7 +581,23 @@
       "group": "Property Management",
       "package": "packages/tidekey-stays.zip",
       "sha256": "c6b9a18ada3bb05666367841872cd14f220cb21fbd079336c75b84b133d868ac",
-      "thumbnail": "previews/tidekey-stays.webp"
+      "thumbnail": "previews/tidekey-stays.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/tidekey-stays/desktop.webp",
+          "width": 1280,
+          "height": 3174,
+          "alt": "Tidekey Stays website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/tidekey-stays/mobile.webp",
+          "width": 390,
+          "height": 2877,
+          "alt": "Tidekey Stays website, full mobile page"
+        }
+      ]
     },
     {
       "id": "yardline-estates",
@@ -239,7 +607,23 @@
       "group": "Property Management",
       "package": "packages/yardline-estates.zip",
       "sha256": "8b5876111346e248902201c2b435e1fafa70b1049a21fe277ca215934d87ce17",
-      "thumbnail": "previews/yardline-estates.webp"
+      "thumbnail": "previews/yardline-estates.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/yardline-estates/desktop.webp",
+          "width": 1280,
+          "height": 2452,
+          "alt": "Yardline Estates website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/yardline-estates/mobile.webp",
+          "width": 390,
+          "height": 2732,
+          "alt": "Yardline Estates website, full mobile page"
+        }
+      ]
     },
     {
       "id": "blue-hour-pool",
@@ -249,7 +633,23 @@
       "group": "Other Field Services",
       "package": "packages/blue-hour-pool.zip",
       "sha256": "386b839d4f6194fd174965b2656b250f226a2f0b9e1bc8be2a876d067d57f145",
-      "thumbnail": "previews/blue-hour-pool.webp"
+      "thumbnail": "previews/blue-hour-pool.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/blue-hour-pool/desktop.webp",
+          "width": 1280,
+          "height": 2500,
+          "alt": "Blue Hour Pool website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/blue-hour-pool/mobile.webp",
+          "width": 390,
+          "height": 2957,
+          "alt": "Blue Hour Pool website, full mobile page"
+        }
+      ]
     },
     {
       "id": "counterbalance-door",
@@ -259,7 +659,23 @@
       "group": "Other Field Services",
       "package": "packages/counterbalance-door.zip",
       "sha256": "e656d7076fe10e2c853966b018ace7e5b5b10bcff48a0bb918c1f18598e8b975",
-      "thumbnail": "previews/counterbalance-door.webp"
+      "thumbnail": "previews/counterbalance-door.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/counterbalance-door/desktop.webp",
+          "width": 1280,
+          "height": 2625,
+          "alt": "Counterbalance Door website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/counterbalance-door/mobile.webp",
+          "width": 390,
+          "height": 2752,
+          "alt": "Counterbalance Door website, full mobile page"
+        }
+      ]
     },
     {
       "id": "dryward-recovery",
@@ -269,7 +685,23 @@
       "group": "Other Field Services",
       "package": "packages/dryward-recovery.zip",
       "sha256": "a104d4cea01d0c9019ce8bc4f367d9f97739af40ac0fa28beb1ce2ee8089dd9e",
-      "thumbnail": "previews/dryward-recovery.webp"
+      "thumbnail": "previews/dryward-recovery.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/dryward-recovery/desktop.webp",
+          "width": 1280,
+          "height": 2546,
+          "alt": "Dryward Recovery website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/dryward-recovery/mobile.webp",
+          "width": 390,
+          "height": 2756,
+          "alt": "Dryward Recovery website, full mobile page"
+        }
+      ]
     },
     {
       "id": "pane-and-line",
@@ -279,7 +711,23 @@
       "group": "Other Field Services",
       "package": "packages/pane-and-line.zip",
       "sha256": "264b896ef6621124564ab5af1714e7013e73cb9c2be33ca56f312154a56626e2",
-      "thumbnail": "previews/pane-and-line.webp"
+      "thumbnail": "previews/pane-and-line.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/pane-and-line/desktop.webp",
+          "width": 1280,
+          "height": 2804,
+          "alt": "Pane & Line website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/pane-and-line/mobile.webp",
+          "width": 390,
+          "height": 2951,
+          "alt": "Pane & Line website, full mobile page"
+        }
+      ]
     },
     {
       "id": "threshold-pest",
@@ -289,7 +737,23 @@
       "group": "Other Field Services",
       "package": "packages/threshold-pest.zip",
       "sha256": "02b719d1a33c01eb44740640966fba3a82cad630705bfe60947196235ce4dccc",
-      "thumbnail": "previews/threshold-pest.webp"
+      "thumbnail": "previews/threshold-pest.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/threshold-pest/desktop.webp",
+          "width": 1280,
+          "height": 2539,
+          "alt": "Threshold Pest website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/threshold-pest/mobile.webp",
+          "width": 390,
+          "height": 2850,
+          "alt": "Threshold Pest website, full mobile page"
+        }
+      ]
     },
     {
       "id": "upper-bough",
@@ -299,7 +763,23 @@
       "group": "Other Field Services",
       "package": "packages/upper-bough.zip",
       "sha256": "502cd6f627f9557313ff29cdc3d69fc1e894b34a560279ee47c5cea649fb5e4b",
-      "thumbnail": "previews/upper-bough.webp"
+      "thumbnail": "previews/upper-bough.webp",
+      "screenshots": [
+        {
+          "device": "desktop",
+          "path": "previews/upper-bough/desktop.webp",
+          "width": 1280,
+          "height": 3387,
+          "alt": "Upper Bough website, full desktop page"
+        },
+        {
+          "device": "mobile",
+          "path": "previews/upper-bough/mobile.webp",
+          "width": 390,
+          "height": 2886,
+          "alt": "Upper Bough website, full mobile page"
+        }
+      ]
     }
   ]
 }
