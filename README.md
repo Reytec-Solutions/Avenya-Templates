@@ -4,10 +4,11 @@ Thirty editable, single-page websites for FieldFlow Website Studio. Browse the p
 
 ## Import in Website Studio
 
-1. Download a ZIP from the catalog below. Leave it zipped.
-2. Open **Website Studio → Versions → Import version…** and choose the ZIP.
-3. Review the imported preview, then select **Apply version** to use it in the current draft.
-4. Replace the sample business details in **Business content**, then use the visual editor to customize the layout and supporting copy. Check the service list, contact links, and request form before publishing.
+On a site with the repository picker, open **Website Studio → Versions → Browse templates**. Search or choose an industry, then select a design to preview. The picker reads this repository using the site's configured read-only GitHub credential or local checkout. [FieldFlow picker and setup instructions](https://github.com/Reytec-Solutions/fieldflow/pull/267)
+
+On a site with the original v1 importer, download a ZIP from the catalog below, leave it zipped, and choose **Versions → Import version…**.
+
+Compare the preview with **Current draft**. **Cancel** returns to the designer. **Apply version** creates a recoverable working version. Replace the sample details in **Business content**, then use **Edit visually** to customize the design. **Save draft** updates the shared draft and **Publish** makes the saved website live.
 
 The templates use fictional businesses, `.example` mailboxes and reserved 555 phone numbers. The booking slot becomes the tenant’s FieldFlow request form after import. A screenshot may show the surrounding section without the entire form.
 
