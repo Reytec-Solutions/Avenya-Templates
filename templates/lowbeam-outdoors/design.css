@@ -1,0 +1,32 @@
+/* Lowbeam Outdoors */
+.lowbeam-outdoors {
+  --paper: #101f33;
+  --ink: #eef5ff;
+  --wash: #1b3451;
+  --action: #b5d7ff;
+  --action-ink: #142a42;
+  --hero-bg: #101f33;
+  --hero-ink: #eef5ff;
+  --display: Optima, Candara, system-ui, sans-serif;
+  --weight: 700;
+  --tracking: -.055em;
+  --radius: 3px;
+  --focus: 58% 57%;
+}
+
+.lowbeam-outdoors .hero-inner { position: relative; display: grid; align-items: end; isolation: isolate; min-height: 565px; }
+.lowbeam-outdoors .hero-text { position: relative; color: var(--hero-ink); background: var(--hero-bg); width: min(47%, 650px); margin: var(--gutter); padding: clamp(26px, 4vw, 58px); }
+.lowbeam-outdoors h1 { font-size: clamp(2.35rem, 5vw, 5.2rem); }
+.lowbeam-outdoors .media { position: absolute; inset: 0; z-index: -1; }
+@media (max-width: 920px) {
+  .lowbeam-outdoors .hero-inner { min-height: 480px; }
+  .lowbeam-outdoors .hero-text { width: min(58%, 590px); }
+}
+@media (max-width: 730px) {
+  .lowbeam-outdoors .hero-inner { min-height: 0; }
+  .lowbeam-outdoors .hero-text { width: auto; margin: 0; padding: 30px var(--gutter); }
+  .lowbeam-outdoors .media { position: static; aspect-ratio: 1.55; }
+}
+
+.lowbeam-outdoors { --guide-bg: #1b3451; --book-bg: #142a42; --mark: #b5d7ff; }
+.lowbeam-outdoors .hero-text { align-self: end; justify-self: end; background: #101f33; }

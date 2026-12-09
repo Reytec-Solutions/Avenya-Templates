@@ -1,0 +1,30 @@
+{
+  "brand_name": "Between Keys",
+  "headline": "From move‑out to move‑in.",
+  "introduction": "We coordinate a vacancy punch list so repairs, cleaning and final checks happen in a workable order.",
+  "about": "Tell us when the unit will be vacant and which access method the team should use.",
+  "email": "service@between-keys.example",
+  "phone": "(317) 555-0123",
+  "address": "Indianapolis, IN",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Bright vacant apartment with paint supplies and drop cloth",
+  "accent_color": "#3b36a2",
+  "services": [
+    {
+      "name": "Vacancy walkthrough",
+      "description": "Record work needed and confirm the preferred handover date.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Trade scheduling",
+      "description": "Sequence touch-ups, repairs and clean so work stays finished.",
+      "icon": "tools"
+    },
+    {
+      "name": "Ready-to-show checks",
+      "description": "Verify agreed punch-list items before keys change hands.",
+      "icon": "installation"
+    }
+  ]
+}

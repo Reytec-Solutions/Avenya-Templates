@@ -1,0 +1,7 @@
+{
+  "id": "relay-house",
+  "name": "Relay House",
+  "industry": "Electrical",
+  "description": "Residential fault finding for breakers that trip repeatedly in Raleigh.",
+  "group": "Electrical"
+}

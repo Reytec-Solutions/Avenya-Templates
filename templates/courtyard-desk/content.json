@@ -1,0 +1,30 @@
+{
+  "brand_name": "Courtyard Desk",
+  "headline": "A local desk for the place you call home.",
+  "introduction": "Reach the team that coordinates repairs, building access and shared-space care for your apartment community.",
+  "about": "Include your building, unit and the best contact route for arranging access.",
+  "email": "service@courtyard-desk.example",
+  "phone": "(207) 555-0118",
+  "address": "Portland, ME",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A quiet landscaped courtyard of a low rise apartment community",
+  "accent_color": "#2b523d",
+  "services": [
+    {
+      "name": "Resident repairs",
+      "description": "Send the issue, access preference and a useful photo.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Shared spaces",
+      "description": "Report door, lighting or courtyard concerns.",
+      "icon": "tools"
+    },
+    {
+      "name": "Owner coordination",
+      "description": "Keep maintenance approvals and resident updates in sync.",
+      "icon": "installation"
+    }
+  ]
+}

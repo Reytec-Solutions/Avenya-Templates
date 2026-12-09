@@ -1,0 +1,26 @@
+/* Springhouse Well */
+.springhouse-well {
+  --paper: #f4f2e5;
+  --ink: #203729;
+  --wash: #e5e9d8;
+  --action: #28533a;
+  --action-ink: #fffbe7;
+  --hero-bg: #e5e9d8;
+  --hero-ink: #203729;
+  --display: Palatino Linotype, Palatino, Georgia, serif;
+  --weight: 700;
+  --tracking: -.043em;
+  --radius: 22px;
+  --focus: 54% 60%;
+}
+
+.springhouse-well .hero-inner { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); align-items: center; width: var(--frame); margin-inline: auto; padding-block: clamp(27px, 7vw, 102px); gap: clamp(22px, 7vw, 110px); }
+.springhouse-well .media { aspect-ratio: var(--ratio, 1.04); border-radius: var(--photo-radius, 40% 40% 4px 4px); }
+.springhouse-well .area { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+@media (max-width: 730px) {
+  .springhouse-well .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .springhouse-well .media { width: 100%; aspect-ratio: var(--ratio-mobile, 1.45); }
+}
+
+.springhouse-well { --photo-radius: 48% 48% 8px 8px; --ratio: .98; --label: Georgia, serif; }
+.springhouse-well .mast-bg { border-bottom: 0; }

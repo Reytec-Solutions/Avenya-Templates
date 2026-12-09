@@ -1,0 +1,29 @@
+/* Upper Bough */
+.upper-bough {
+  --paper: #f1f0e2;
+  --ink: #223425;
+  --wash: #e5e6d3;
+  --action: #35593d;
+  --action-ink: #fffbe9;
+  --hero-bg: #f1f0e2;
+  --hero-ink: #223425;
+  --display: Palatino, Georgia, serif;
+  --weight: 650;
+  --tracking: -.053em;
+  --radius: 0px;
+  --focus: 53% 44%;
+}
+
+.upper-bough .mast-bg { border-bottom-color: transparent; }
+.upper-bough .hero-inner { display: grid; gap: clamp(25px, 4vw, 62px); padding-top: clamp(28px, 5vw, 80px); }
+.upper-bough .hero-text { justify-items: center; text-align: center; padding-inline: var(--gutter); gap: 16px; }
+.upper-bough h1 { --headline-width: 20ch; }
+.upper-bough .media { width: var(--frame); margin: 0 auto; aspect-ratio: var(--ratio, 2.4); border-radius: var(--photo-radius, 0); }
+.upper-bough .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); }
+@media (max-width: 730px) {
+  .upper-bough .media { aspect-ratio: var(--ratio-mobile, 1.42); }
+  .upper-bough .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.upper-bough { --ratio: 2.03; --ratio-mobile: 1.15; --book-bg: #274c37; }
+@media (min-width: 731px) { .upper-bough .hero .hero-text { margin: auto; width: var(--frame); padding: 0; justify-items: end; text-align: right; } }

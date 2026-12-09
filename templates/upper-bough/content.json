@@ -1,0 +1,30 @@
+{
+  "brand_name": "Upper Bough",
+  "headline": "Good decisions start at the roots.",
+  "introduction": "We look at the whole tree and the space it lives in before recommending pruning, monitoring or further assessment.",
+  "about": "Photos from a distance help us see surrounding structures and access limits.",
+  "email": "service@upper-bough.example",
+  "phone": "(541) 555-0124",
+  "address": "Eugene, OR",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Arborist preparing climbing gear beside a mature oak",
+  "accent_color": "#35593d",
+  "services": [
+    {
+      "name": "Tree assessment",
+      "description": "Review visible condition, recent changes and site constraints.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Structural pruning",
+      "description": "Discuss young-tree structure and clearance needs.",
+      "icon": "tools"
+    },
+    {
+      "name": "Storm follow-up",
+      "description": "Inspect accessible damage and recommend priorities.",
+      "icon": "installation"
+    }
+  ]
+}

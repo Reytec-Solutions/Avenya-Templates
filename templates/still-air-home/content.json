@@ -1,0 +1,30 @@
+{
+  "brand_name": "Still Air Home",
+  "headline": "Make the air feel even from room to room.",
+  "introduction": "We investigate uneven airflow, noisy returns and filter fit, then explain the changes that suit your existing system.",
+  "about": "Note when a room feels stuffy and whether the door is usually open or closed.",
+  "email": "service@still-air-home.example",
+  "phone": "(804) 555-0116",
+  "address": "Richmond, VA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A bright, quiet nursery with a discreet air supply vent",
+  "accent_color": "#175641",
+  "services": [
+    {
+      "name": "Airflow review",
+      "description": "Compare comfort complaints with supply and return locations.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Filtration fit",
+      "description": "Confirm size and discuss compatible options for your equipment.",
+      "icon": "tools"
+    },
+    {
+      "name": "Return air checks",
+      "description": "Review blocked or noisy returns and access for follow-up.",
+      "icon": "installation"
+    }
+  ]
+}

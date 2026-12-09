@@ -1,0 +1,30 @@
+{
+  "brand_name": "Rowhouse Ledger",
+  "headline": "Know what’s happening at every address.",
+  "introduction": "We coordinate lettings, routine repairs and handovers for landlords who want a clearer record across a few properties.",
+  "about": "Share the addresses, occupancy and what you want to take off your own list.",
+  "email": "service@rowhouse-ledger.example",
+  "phone": "(410) 555-0119",
+  "address": "Baltimore, MD",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Baltimore-style rental row houses with distinct front doors",
+  "accent_color": "#17334d",
+  "services": [
+    {
+      "name": "Lettings coordination",
+      "description": "Prepare listings and schedule access for approved showings.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Repair approvals",
+      "description": "Agree on who approves work and where costs are recorded.",
+      "icon": "tools"
+    },
+    {
+      "name": "Owner reporting",
+      "description": "Keep a digest of repairs, open decisions and planned handovers.",
+      "icon": "installation"
+    }
+  ]
+}

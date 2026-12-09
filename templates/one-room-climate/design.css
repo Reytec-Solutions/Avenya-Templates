@@ -1,0 +1,29 @@
+/* One Room Climate */
+.one-room-climate {
+  --paper: #fbf1ed;
+  --ink: #48202a;
+  --wash: #f0dfda;
+  --action: #f3d7cc;
+  --action-ink: #51172a;
+  --hero-bg: #762c43;
+  --hero-ink: #fff4ea;
+  --display: Palatino, Georgia, serif;
+  --weight: 500;
+  --tracking: -.051em;
+  --radius: 0px;
+  --focus: 58% 45%;
+}
+
+.one-room-climate .hero-inner { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); grid-template-areas: "image copy"; width: var(--frame); margin: 0 auto; gap: clamp(26px, 7vw, 108px); padding-block: clamp(32px, 5vw, 78px); align-items: center; }
+.one-room-climate .hero-text { grid-area: copy; }
+.one-room-climate .media { grid-area: image; aspect-ratio: .94; border-radius: var(--photo-radius, 0); }
+.one-room-climate .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 730px) {
+  .one-room-climate .hero-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "image"; }
+  .one-room-climate .media { aspect-ratio: 1.48; }
+  .one-room-climate .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.one-room-climate { --book-bg: #762c43; --guide-bg: #fbf1ed; }
+.one-room-climate .hero .media { aspect-ratio: 1.05; }
+.one-room-climate .hero .hero-text { padding-block: 16px; }

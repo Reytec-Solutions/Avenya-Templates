@@ -1,0 +1,30 @@
+{
+  "brand_name": "Dryward Recovery",
+  "headline": "Find where the water went.",
+  "introduction": "After the source is controlled, we assess the wet areas and plan drying, removal or follow-up checks based on what we find.",
+  "about": "Share when water was found, how long it may have run and which rooms are affected.",
+  "email": "service@dryward-recovery.example",
+  "phone": "(402) 555-0125",
+  "address": "Omaha, NE",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Water damage restoration drying fans in a stripped living room",
+  "accent_color": "#f9af70",
+  "services": [
+    {
+      "name": "Moisture assessment",
+      "description": "Map accessible wet areas and note affected materials.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Drying setup",
+      "description": "Place suitable equipment and discuss power and access requirements.",
+      "icon": "tools"
+    },
+    {
+      "name": "Progress checks",
+      "description": "Take follow-up readings and record the drying status.",
+      "icon": "installation"
+    }
+  ]
+}

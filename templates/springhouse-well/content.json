@@ -1,0 +1,30 @@
+{
+  "brand_name": "Springhouse Well",
+  "headline": "Steady water at the end of the lane.",
+  "introduction": "We diagnose private well pressure, pump cycling and filtration issues at homes beyond the municipal supply.",
+  "about": "Mention whether it falls at every tap, changes after heavy use or comes back after the pump runs.",
+  "email": "service@springhouse-well.example",
+  "phone": "(828) 555-0104",
+  "address": "Asheville, NC",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Private well pressure tank and timber utility outbuilding",
+  "accent_color": "#28533a",
+  "services": [
+    {
+      "name": "Pressure tank checks",
+      "description": "Compare tank behavior with the pump and pressure switch.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Pump diagnostics",
+      "description": "Identify electrical, flow or equipment symptoms before quoting replacement.",
+      "icon": "tools"
+    },
+    {
+      "name": "Filter servicing",
+      "description": "Match replacement cartridges and service intervals to your system.",
+      "icon": "installation"
+    }
+  ]
+}

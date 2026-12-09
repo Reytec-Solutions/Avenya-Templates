@@ -1,0 +1,30 @@
+{
+  "brand_name": "Blue Hour Pool",
+  "headline": "Spend the weekend in the water.",
+  "introduction": "We take care of regular pool checks, cleaning and equipment observations around the days you use it most.",
+  "about": "Share the finish, approximate size and current equipment if you know it.",
+  "email": "service@blue-hour-pool.example",
+  "phone": "(619) 555-0126",
+  "address": "San Diego, CA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A residential swimming pool with a technician testing water",
+  "accent_color": "#19484a",
+  "services": [
+    {
+      "name": "Routine pool care",
+      "description": "Skim, brush and check water readings on an agreed schedule.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Equipment checks",
+      "description": "Look for visible leaks, unusual noise or reduced circulation.",
+      "icon": "tools"
+    },
+    {
+      "name": "Seasonal start-up",
+      "description": "Review the equipment and pool condition after a pause.",
+      "icon": "installation"
+    }
+  ]
+}

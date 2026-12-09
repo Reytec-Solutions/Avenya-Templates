@@ -1,0 +1,30 @@
+{
+  "brand_name": "Threshold Pest",
+  "headline": "Find the way in.",
+  "introduction": "We inspect entry points and signs of activity, then explain the prevention and follow-up options for your property.",
+  "about": "If you can, share a photo of what you saw and note the room or exterior wall nearby.",
+  "email": "service@threshold-pest.example",
+  "phone": "(615) 555-0128",
+  "address": "Nashville, TN",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Technician checking the foundation of a brick home",
+  "accent_color": "#50381e",
+  "services": [
+    {
+      "name": "Entry-point inspections",
+      "description": "Look at accessible gaps, vents and door thresholds.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Activity assessment",
+      "description": "Review where you saw signs and how recently they appeared.",
+      "icon": "tools"
+    },
+    {
+      "name": "Prevention planning",
+      "description": "Identify exclusion work and practical monitoring points.",
+      "icon": "installation"
+    }
+  ]
+}

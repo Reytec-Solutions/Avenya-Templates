@@ -1,0 +1,26 @@
+/* Still Air Home */
+.still-air-home {
+  --paper: #ecf8ee;
+  --ink: #143c30;
+  --wash: #d5efdc;
+  --action: #175641;
+  --action-ink: #f8fff8;
+  --hero-bg: #d5efdc;
+  --hero-ink: #143c30;
+  --display: Georgia, serif;
+  --weight: 650;
+  --tracking: -.053em;
+  --radius: 999px;
+  --focus: 46% 41%;
+}
+
+.still-air-home .hero-inner { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); align-items: center; width: var(--frame); margin-inline: auto; padding-block: clamp(27px, 7vw, 102px); gap: clamp(22px, 7vw, 110px); }
+.still-air-home .media { aspect-ratio: var(--ratio, 1.04); border-radius: var(--photo-radius, 40% 40% 4px 4px); }
+.still-air-home .area { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+@media (max-width: 730px) {
+  .still-air-home .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .still-air-home .media { width: 100%; aspect-ratio: var(--ratio-mobile, 1.45); }
+}
+
+.still-air-home { --ratio: 1.18; --photo-radius: 0 40% 40% 0; --book-bg: #175641; }
+.still-air-home .guide-qa .guide-inner { max-width: 850px; }

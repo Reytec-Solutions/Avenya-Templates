@@ -1,0 +1,30 @@
+/* Rowhouse Ledger */
+.rowhouse-ledger {
+  --paper: #f1f3f5;
+  --ink: #183047;
+  --wash: #dfe7ed;
+  --action: #e1edf6;
+  --action-ink: #19364c;
+  --hero-bg: #17334d;
+  --hero-ink: #f5faff;
+  --display: Baskerville, Georgia, serif;
+  --weight: 650;
+  --tracking: -.053em;
+  --radius: 0px;
+  --focus: 56% 50%;
+}
+
+.rowhouse-ledger .hero-inner { display: grid; grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr); grid-template-rows: 1fr auto; width: var(--frame); margin: 0 auto; gap: 20px clamp(18px, 5vw, 72px); padding-block: clamp(32px, 6vw, 84px); }
+.rowhouse-ledger h1 { --headline-width: 15ch; }
+.rowhouse-ledger .media { grid-column: 2; grid-row: 1 / 3; min-height: 410px; position: relative; }
+.rowhouse-ledger .media img { position: absolute; inset: 0; }
+.rowhouse-ledger .jump-links { display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 12px 0; border-top: 1px solid var(--line); font: 700 .88rem/1.5 var(--label); }
+.rowhouse-ledger .jump-links a { text-underline-offset: .29em; }
+@media (max-width: 730px) {
+  .rowhouse-ledger .hero-inner { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+  .rowhouse-ledger .media { grid-column: auto; grid-row: auto; min-height: 0; aspect-ratio: 1.68; }
+}
+
+.rowhouse-ledger { --book-bg: #17334d; --label: Georgia, serif; }
+.rowhouse-ledger .hero .media { border: 1px solid #ddebf7; }
+@media (min-width: 731px) { .rowhouse-ledger .hero-inner { grid-template-columns: .92fr 1.08fr; } }

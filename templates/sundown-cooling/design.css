@@ -1,0 +1,30 @@
+/* Sundown Cooling */
+.sundown-cooling {
+  --paper: #fff7ee;
+  --ink: #41201c;
+  --wash: #f7e3d6;
+  --action: #fff0d6;
+  --action-ink: #6c2b21;
+  --hero-bg: #992f25;
+  --hero-ink: #fff6e0;
+  --display: Helvetica Neue, Arial, sans-serif;
+  --weight: 800;
+  --tracking: -.07em;
+  --radius: 9px;
+  --focus: 55% 46%;
+}
+
+.sundown-cooling .mast-bg { background: var(--action); color: var(--action-ink); }
+.sundown-cooling .mast .button { background: var(--action-ink); color: var(--action); }
+.sundown-cooling .brand-dot { background: currentColor; }
+.sundown-cooling .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .81fr); min-height: min(57vw, 646px); }
+.sundown-cooling .hero-text { padding: clamp(36px, 6vw, 94px) var(--gutter); }
+.sundown-cooling .media { min-height: 100%; }
+.sundown-cooling .area { border-top: 1px solid var(--line); padding-top: 10px; }
+@media (max-width: 730px) {
+  .sundown-cooling .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .sundown-cooling .media { min-height: 0; aspect-ratio: 1.65; }
+}
+
+.sundown-cooling { --band: #f5e1d4; --book-bg: #812c25; --mark: #992f25; }
+@media (min-width: 731px) { .sundown-cooling .media { border-radius: 7rem 0 0 0; } }

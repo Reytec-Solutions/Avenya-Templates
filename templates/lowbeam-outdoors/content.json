@@ -1,0 +1,30 @@
+{
+  "brand_name": "Lowbeam Outdoors",
+  "headline": "A quieter kind of curb appeal.",
+  "introduction": "Light gates, steps and garden paths with carefully aimed fixtures and accessible controls.",
+  "about": "Tell us where you arrive after dark and which neighboring windows need to stay unlit.",
+  "email": "service@lowbeam-outdoors.example",
+  "phone": "(404) 555-0111",
+  "address": "Atlanta, GA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Architectural path lights across a garden at dusk",
+  "accent_color": "#b5d7ff",
+  "services": [
+    {
+      "name": "Path and step lighting",
+      "description": "Mark changes in level while keeping glare out of sightlines.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Accent lighting",
+      "description": "Use shielded fixtures for selected trees and architectural details.",
+      "icon": "tools"
+    },
+    {
+      "name": "Control upgrades",
+      "description": "Replace aging transformers or timers and set practical schedules.",
+      "icon": "installation"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand_name": "Clay & Copper",
+  "headline": "A better bathroom begins behind the wall.",
+  "introduction": "We plan taps, valves, drains and wet-room plumbing together, so the room works as well as it looks.",
+  "about": "A rough sketch, fixture shortlist or set of room photos is enough to start the conversation.",
+  "email": "service@clay-and-copper.example",
+  "phone": "(503) 555-0101",
+  "address": "Portland, OR",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Olive tiled bathroom with a brass shower and timber vanity",
+  "accent_color": "#394d37",
+  "services": [
+    {
+      "name": "Bathroom rough-in",
+      "description": "Set water and waste connections to suit the room plan.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Fixtures and brassware",
+      "description": "Coordinate valves, trim and taps with your finishes.",
+      "icon": "tools"
+    },
+    {
+      "name": "Wet-room drainage",
+      "description": "Plan thresholds, floor gradients and drain placement early.",
+      "icon": "installation"
+    }
+  ]
+}

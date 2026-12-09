@@ -1,0 +1,30 @@
+{
+  "brand_name": "Rivet Waterworks",
+  "headline": "Keep the building open.",
+  "introduction": "We coordinate pipe repairs, valve changes and phased shutdowns around your tenants and operating hours.",
+  "about": "Send building access requirements, affected zones and any tenant notice period.",
+  "email": "service@rivet-waterworks.example",
+  "phone": "(206) 555-0103",
+  "address": "Seattle, WA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Commercial plant room with orderly copper and steel plumbing",
+  "accent_color": "#1c566c",
+  "services": [
+    {
+      "name": "Isolation valves",
+      "description": "Identify zones, label shutoffs and stage replacements.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Plant-room pipework",
+      "description": "Replace worn sections with agreed outage windows.",
+      "icon": "tools"
+    },
+    {
+      "name": "Occupancy changeovers",
+      "description": "Coordinate fixture connections before handover.",
+      "icon": "installation"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand_name": "North Window Heat",
+  "headline": "Warmth through a Vermont winter.",
+  "introduction": "Explore whether a heat pump can carry your home’s heating load, with a plan for the coldest evenings.",
+  "about": "Tell us which rooms are difficult to heat and how you handle overnight temperatures today.",
+  "email": "service@north-window-heat.example",
+  "phone": "(802) 555-0113",
+  "address": "Burlington, VT",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Modern cold-climate home with an outdoor heat pump",
+  "accent_color": "#244b60",
+  "services": [
+    {
+      "name": "Heat pump assessment",
+      "description": "Review existing heat, room use and winter comfort concerns.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Outdoor placement",
+      "description": "Consider clearance, snow accumulation and service access.",
+      "icon": "tools"
+    },
+    {
+      "name": "Backup heat review",
+      "description": "Discuss where existing heat still belongs in the plan.",
+      "icon": "installation"
+    }
+  ]
+}

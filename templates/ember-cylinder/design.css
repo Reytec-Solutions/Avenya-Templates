@@ -1,0 +1,29 @@
+/* Ember Cylinder */
+.ember-cylinder {
+  --paper: #fff1e6;
+  --ink: #552812;
+  --wash: #efdecc;
+  --action: #8f3a20;
+  --action-ink: #fff6e8;
+  --hero-bg: #f0cdb7;
+  --hero-ink: #552812;
+  --display: Iowan Old Style, Georgia, serif;
+  --weight: 650;
+  --tracking: -.055em;
+  --radius: 999px;
+  --focus: 55% 56%;
+}
+
+.ember-cylinder .hero-inner { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); grid-template-areas: "image copy"; width: var(--frame); margin: 0 auto; gap: clamp(26px, 7vw, 108px); padding-block: clamp(32px, 5vw, 78px); align-items: center; }
+.ember-cylinder .hero-text { grid-area: copy; }
+.ember-cylinder .media { grid-area: image; aspect-ratio: .94; border-radius: var(--photo-radius, 0); }
+.ember-cylinder .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 730px) {
+  .ember-cylinder .hero-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "image"; }
+  .ember-cylinder .media { aspect-ratio: 1.48; }
+  .ember-cylinder .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.ember-cylinder { --photo-radius: 14px; --guide-bg: #fff1e6; --book-bg: #7a331f; }
+.ember-cylinder .hero-inner { grid-template-areas: 'copy image'; }
+@media (max-width: 730px) { .ember-cylinder .hero-inner { grid-template-areas: 'copy' 'image'; } }

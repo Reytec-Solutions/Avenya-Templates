@@ -1,0 +1,30 @@
+{
+  "brand_name": "Sluice Response",
+  "headline": "Water where it shouldn’t be?",
+  "introduction": "Tell us where the water is coming from and whether it is still running. Our Tacoma dispatch desk will help you arrange the right visit.",
+  "about": "If you can safely reach the shutoff, close it and keep clear of water near electrical equipment.",
+  "email": "service@sluice-response.example",
+  "phone": "(253) 555-0100",
+  "address": "Tacoma, WA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Plumber working on a water shutoff in a wet utility room",
+  "accent_color": "#f5d33e",
+  "services": [
+    {
+      "name": "Burst supply lines",
+      "description": "Find the failed section and isolate it before repair.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Overflowing fixtures",
+      "description": "Identify the source, make the fixture safe and clear the blockage.",
+      "icon": "tools"
+    },
+    {
+      "name": "Leak tracing",
+      "description": "Track hidden moisture around walls, floors and ceilings.",
+      "icon": "installation"
+    }
+  ]
+}

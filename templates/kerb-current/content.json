@@ -1,0 +1,30 @@
+{
+  "brand_name": "Kerb Current",
+  "headline": "Plug in where you park.",
+  "introduction": "We assess your panel, cable route and parking setup before recommending a charger installation.",
+  "about": "Show the electrical panel, the parking bay and the route between them.",
+  "email": "service@kerb-current.example",
+  "phone": "(612) 555-0108",
+  "address": "Minneapolis, MN",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Electric vehicle charging under a timber carport",
+  "accent_color": "#c9fc62",
+  "services": [
+    {
+      "name": "Charger site survey",
+      "description": "Review distance, cable routing and weather exposure.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Dedicated circuit",
+      "description": "Specify wiring and protection for the selected equipment.",
+      "icon": "tools"
+    },
+    {
+      "name": "Load management",
+      "description": "Discuss configurations that fit existing service capacity.",
+      "icon": "installation"
+    }
+  ]
+}

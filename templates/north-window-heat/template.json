@@ -1,0 +1,7 @@
+{
+  "id": "north-window-heat",
+  "name": "North Window Heat",
+  "industry": "HVAC",
+  "description": "Heat pump evaluations for cold-climate homes around Burlington.",
+  "group": "HVAC"
+}

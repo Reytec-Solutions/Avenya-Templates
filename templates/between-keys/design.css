@@ -1,0 +1,30 @@
+/* Between Keys */
+.between-keys {
+  --paper: #f1f2ff;
+  --ink: #21215b;
+  --wash: #e4e5ff;
+  --action: #e7eaff;
+  --action-ink: #292479;
+  --hero-bg: #3b36a2;
+  --hero-ink: #f8f7ff;
+  --display: Verdana, sans-serif;
+  --weight: 750;
+  --tracking: -.085em;
+  --radius: 6px;
+  --focus: 55% 50%;
+}
+
+.between-keys .mast-bg { background: var(--action); color: var(--action-ink); }
+.between-keys .mast .button { background: var(--action-ink); color: var(--action); }
+.between-keys .brand-dot { background: currentColor; }
+.between-keys .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .81fr); min-height: min(57vw, 646px); }
+.between-keys .hero-text { padding: clamp(36px, 6vw, 94px) var(--gutter); }
+.between-keys .media { min-height: 100%; }
+.between-keys .area { border-top: 1px solid var(--line); padding-top: 10px; }
+@media (max-width: 730px) {
+  .between-keys .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .between-keys .media { min-height: 0; aspect-ratio: 1.65; }
+}
+
+.between-keys { --band: #dce1ff; --book-bg: #292479; --label: ui-monospace, monospace; --mark: #4139ab; }
+@media (min-width: 731px) { .between-keys .hero-inner { grid-template-columns: 1.24fr 1fr; } .between-keys .hero .media { margin-block: 28px; min-height: 0; } }

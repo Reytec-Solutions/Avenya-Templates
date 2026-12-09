@@ -1,0 +1,28 @@
+/* Kerb Current */
+.kerb-current {
+  --paper: #eff0dd;
+  --ink: #1c2419;
+  --wash: #e1e9d5;
+  --action: #c9fc62;
+  --action-ink: #18240b;
+  --hero-bg: #d9f4ad;
+  --hero-ink: #202718;
+  --display: Arial Black, Arial, sans-serif;
+  --weight: 800;
+  --tracking: -.078em;
+  --radius: 0px;
+  --focus: 57% 47%;
+}
+
+.kerb-current .hero-inner { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); min-height: min(52vw, 622px); }
+.kerb-current .hero-text { grid-column: 2; grid-row: 1; padding: clamp(26px, 6vw, 100px) var(--gutter); }
+.kerb-current .media { grid-column: 1; grid-row: 1; }
+.kerb-current .area { font-family: var(--label); }
+@media (max-width: 730px) {
+  .kerb-current .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .kerb-current .hero-text, .kerb-current .media { grid-column: auto; grid-row: auto; }
+  .kerb-current .media { aspect-ratio: 1.6; }
+}
+
+.kerb-current { --band: #212a1c; --band-ink: #e6ffc7; --label: ui-monospace, monospace; }
+@media (min-width: 731px) { .kerb-current .hero .media { clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%); } }

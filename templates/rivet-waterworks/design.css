@@ -1,0 +1,28 @@
+/* Rivet Waterworks */
+.rivet-waterworks {
+  --paper: #eef1f0;
+  --ink: #172c35;
+  --wash: #dbe5e8;
+  --action: #1c566c;
+  --action-ink: #ffffff;
+  --hero-bg: #dbe5e8;
+  --hero-ink: #172c35;
+  --display: Arial, sans-serif;
+  --weight: 800;
+  --tracking: -.07em;
+  --radius: 4px;
+  --focus: 44% 50%;
+}
+
+.rivet-waterworks .hero-inner { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); min-height: min(52vw, 622px); }
+.rivet-waterworks .hero-text { grid-column: 2; grid-row: 1; padding: clamp(26px, 6vw, 100px) var(--gutter); }
+.rivet-waterworks .media { grid-column: 1; grid-row: 1; }
+.rivet-waterworks .area { font-family: var(--label); }
+@media (max-width: 730px) {
+  .rivet-waterworks .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .rivet-waterworks .hero-text, .rivet-waterworks .media { grid-column: auto; grid-row: auto; }
+  .rivet-waterworks .media { aspect-ratio: 1.6; }
+}
+
+.rivet-waterworks { --book-bg: #172f3a; }
+@media (min-width: 731px) { .rivet-waterworks .hero-inner { grid-template-columns: 1.24fr 1fr; } .rivet-waterworks .guide-matrix .guide-inner { grid-template-columns: .59fr 1.41fr; } }

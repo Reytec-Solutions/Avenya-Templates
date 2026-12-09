@@ -1,0 +1,30 @@
+/* Dryward Recovery */
+.dryward-recovery {
+  --paper: #edf1f0;
+  --ink: #193049;
+  --wash: #e1e8e7;
+  --action: #f9af70;
+  --action-ink: #332517;
+  --hero-bg: #17283e;
+  --hero-ink: #fff6eb;
+  --display: Helvetica Neue, Arial, sans-serif;
+  --weight: 800;
+  --tracking: -.064em;
+  --radius: 0px;
+  --focus: 58% 52%;
+}
+
+.dryward-recovery .mast-bg { background: var(--action); color: var(--action-ink); }
+.dryward-recovery .mast .button { background: var(--action-ink); color: var(--action); }
+.dryward-recovery .brand-dot { background: currentColor; }
+.dryward-recovery .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .81fr); min-height: min(57vw, 646px); }
+.dryward-recovery .hero-text { padding: clamp(36px, 6vw, 94px) var(--gutter); }
+.dryward-recovery .media { min-height: 100%; }
+.dryward-recovery .area { border-top: 1px solid var(--line); padding-top: 10px; }
+@media (max-width: 730px) {
+  .dryward-recovery .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .dryward-recovery .media { min-height: 0; aspect-ratio: 1.65; }
+}
+
+.dryward-recovery { --band: #e0e9ea; --book-bg: #23364e; }
+@media (min-width: 731px) { .dryward-recovery .hero-inner { grid-template-columns: .87fr 1.13fr; min-height: 485px; } }

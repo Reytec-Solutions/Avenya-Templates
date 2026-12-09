@@ -1,0 +1,30 @@
+{
+  "brand_name": "Sundown Cooling",
+  "headline": "Get the cool air moving again.",
+  "introduction": "Tell us what your system is doing, even if all you know is that it stopped cooling. We’ll arrange a diagnostic visit.",
+  "about": "Share whether the unit runs, whether air moves at the vents and when cooling last worked.",
+  "email": "service@sundown-cooling.example",
+  "phone": "(602) 555-0112",
+  "address": "Phoenix, AZ",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "HVAC technician beside an outdoor air conditioner in summer",
+  "accent_color": "#992f25",
+  "services": [
+    {
+      "name": "Cooling diagnostics",
+      "description": "Check equipment response, thermostat settings and airflow.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Airflow checks",
+      "description": "Look at filters, returns and obvious supply restrictions.",
+      "icon": "tools"
+    },
+    {
+      "name": "Replacement planning",
+      "description": "Compare repair scope with replacement when equipment is nearing end of life.",
+      "icon": "installation"
+    }
+  ]
+}

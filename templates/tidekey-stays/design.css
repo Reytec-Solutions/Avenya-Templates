@@ -1,0 +1,30 @@
+/* Tidekey Stays */
+.tidekey-stays {
+  --paper: #faf0df;
+  --ink: #463427;
+  --wash: #ede2cc;
+  --action: #785636;
+  --action-ink: #fff7e7;
+  --hero-bg: #faf0df;
+  --hero-ink: #463427;
+  --display: Georgia, serif;
+  --weight: 400;
+  --tracking: -.061em;
+  --radius: 999px;
+  --focus: 50% 46%;
+}
+
+.tidekey-stays .mast-bg { border-bottom-color: transparent; }
+.tidekey-stays .hero-inner { display: grid; gap: clamp(25px, 4vw, 62px); padding-top: clamp(28px, 5vw, 80px); }
+.tidekey-stays .hero-text { justify-items: center; text-align: center; padding-inline: var(--gutter); gap: 16px; }
+.tidekey-stays h1 { --headline-width: 20ch; }
+.tidekey-stays .media { width: var(--frame); margin: 0 auto; aspect-ratio: var(--ratio, 2.4); border-radius: var(--photo-radius, 0); }
+.tidekey-stays .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); }
+@media (max-width: 730px) {
+  .tidekey-stays .media { aspect-ratio: var(--ratio-mobile, 1.42); }
+  .tidekey-stays .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.tidekey-stays { --ratio: 2.2; --photo-radius: 42px 42px 0 0; --book-bg: #4a3525; }
+.tidekey-stays .hero .hero-text p { max-width: 45ch; }
+.tidekey-stays .guide { background: var(--paper); }

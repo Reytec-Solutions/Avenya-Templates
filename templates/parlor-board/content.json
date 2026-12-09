@@ -1,0 +1,30 @@
+{
+  "brand_name": "Parlor Board",
+  "headline": "Care for the building you share.",
+  "introduction": "We help condominium boards prepare maintenance decisions and keep residents informed about shared work.",
+  "about": "Share the maintenance concern, the next meeting date and any documents already available.",
+  "email": "service@parlor-board.example",
+  "phone": "(617) 555-0122",
+  "address": "Boston, MA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Historic condominium lobby with a stone staircase",
+  "accent_color": "#795029",
+  "services": [
+    {
+      "name": "Preventive maintenance",
+      "description": "Build a recurring checklist for shared building systems.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Board approvals",
+      "description": "Present vendor scope and access needs for decisions.",
+      "icon": "tools"
+    },
+    {
+      "name": "Resident notices",
+      "description": "Coordinate practical announcements before work starts.",
+      "icon": "installation"
+    }
+  ]
+}

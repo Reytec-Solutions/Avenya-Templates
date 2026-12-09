@@ -1,0 +1,30 @@
+{
+  "brand_name": "Tidekey Stays",
+  "headline": "Ready before the next check-in.",
+  "introduction": "We coordinate reset visits, supply checks and minor fixes between departures and arrivals at coastal rentals.",
+  "about": "Share checkout, check-in and whether keys or codes change between guests.",
+  "email": "service@tidekey-stays.example",
+  "phone": "(843) 555-0120",
+  "address": "Charleston, SC",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Coastal vacation home porch with linen seating",
+  "accent_color": "#785636",
+  "services": [
+    {
+      "name": "Turnover coordination",
+      "description": "Plan clean, linen and supply checks around booking windows.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Guest-ready checks",
+      "description": "Verify agreed arrival essentials and flag anything out of place.",
+      "icon": "tools"
+    },
+    {
+      "name": "Maintenance visits",
+      "description": "Arrange minor fixes between stays and document follow-up.",
+      "icon": "installation"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "brand_name": "Pane & Line",
+  "headline": "Clear glass before the doors open.",
+  "introduction": "Arrange an interior, exterior or recurring clean around foot traffic, opening hours and display moves.",
+  "about": "Send a clear photo of the glass, awnings and obstructions before we price the work.",
+  "email": "service@pane-and-line.example",
+  "phone": "(312) 555-0127",
+  "address": "Chicago, IL",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Window cleaning technician outside a glass retail frontage",
+  "accent_color": "#205061",
+  "services": [
+    {
+      "name": "Storefront glass",
+      "description": "Clean doors and display panes around trading hours.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Low-rise exterior glass",
+      "description": "Review safe access and water availability before the visit.",
+      "icon": "tools"
+    },
+    {
+      "name": "Recurring routes",
+      "description": "Agree on a frequency that suits footfall and exposure.",
+      "icon": "installation"
+    }
+  ]
+}

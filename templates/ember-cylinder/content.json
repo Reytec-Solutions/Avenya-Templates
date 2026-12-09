@@ -1,0 +1,30 @@
+{
+  "brand_name": "Ember Cylinder",
+  "headline": "Hot water, back on schedule.",
+  "introduction": "Get advice on a leaking tank, an unreliable heater or a replacement that fits your household’s routine.",
+  "about": "Send the model label, a wide photo and a note on when hot water usually runs out.",
+  "email": "service@ember-cylinder.example",
+  "phone": "(608) 555-0105",
+  "address": "Madison, WI",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Domestic water heater fitted beneath a stair",
+  "accent_color": "#8f3a20",
+  "services": [
+    {
+      "name": "Heater fault finding",
+      "description": "Check the unit, supply and symptoms before suggesting parts.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Tank changeouts",
+      "description": "Plan trade-in, access and connections around your home.",
+      "icon": "tools"
+    },
+    {
+      "name": "Efficiency options",
+      "description": "Compare installation needs for tank and heat-pump water heaters.",
+      "icon": "installation"
+    }
+  ]
+}

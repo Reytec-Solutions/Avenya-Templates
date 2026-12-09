@@ -1,0 +1,30 @@
+{
+  "brand_name": "Roofline Mechanical",
+  "headline": "Work above the ceiling. Business below.",
+  "introduction": "We coordinate rooftop HVAC maintenance around opening hours, roof access and tenants’ temperature complaints.",
+  "about": "Send site contacts, roof hatch details and a list of the suites with complaints.",
+  "email": "service@roofline-mechanical.example",
+  "phone": "(704) 555-0115",
+  "address": "Charlotte, NC",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Commercial HVAC unit on a city roof",
+  "accent_color": "#e4ebdf",
+  "services": [
+    {
+      "name": "Rooftop unit diagnostics",
+      "description": "Match equipment IDs to reported zones and assess the issue.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Service scheduling",
+      "description": "Group roof access and routine checks by site.",
+      "icon": "tools"
+    },
+    {
+      "name": "Replacement coordination",
+      "description": "Discuss access, lifting needs and tenant notice before procurement.",
+      "icon": "installation"
+    }
+  ]
+}

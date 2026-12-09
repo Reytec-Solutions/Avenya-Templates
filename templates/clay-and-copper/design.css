@@ -1,0 +1,29 @@
+/* Clay & Copper */
+.clay-and-copper {
+  --paper: #f4f2e8;
+  --ink: #29392c;
+  --wash: #e9ebdb;
+  --action: #394d37;
+  --action-ink: #fff7da;
+  --hero-bg: #f4f2e8;
+  --hero-ink: #29392c;
+  --display: Georgia, serif;
+  --weight: 400;
+  --tracking: -.06em;
+  --radius: 0px;
+  --focus: 55% 52%;
+}
+
+.clay-and-copper .mast-bg { border-bottom-color: transparent; }
+.clay-and-copper .hero-inner { display: grid; gap: clamp(25px, 4vw, 62px); padding-top: clamp(28px, 5vw, 80px); }
+.clay-and-copper .hero-text { justify-items: center; text-align: center; padding-inline: var(--gutter); gap: 16px; }
+.clay-and-copper h1 { --headline-width: 20ch; }
+.clay-and-copper .media { width: var(--frame); margin: 0 auto; aspect-ratio: var(--ratio, 2.4); border-radius: var(--photo-radius, 0); }
+.clay-and-copper .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); }
+@media (max-width: 730px) {
+  .clay-and-copper .media { aspect-ratio: var(--ratio-mobile, 1.42); }
+  .clay-and-copper .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.clay-and-copper { --ratio: 2.85; --book-bg: #354c3b; --guide-bg: #f4f2e8; }
+.clay-and-copper .guide-essay article { border-inline: 0; }

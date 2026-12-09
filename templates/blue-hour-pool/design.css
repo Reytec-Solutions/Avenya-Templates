@@ -1,0 +1,32 @@
+/* Blue Hour Pool */
+.blue-hour-pool {
+  --paper: #e9f8f5;
+  --ink: #123b3d;
+  --wash: #d4eee7;
+  --action: #acf6df;
+  --action-ink: #123b3d;
+  --hero-bg: #19484a;
+  --hero-ink: #f3fffb;
+  --display: Avenir Next, Avenir, system-ui, sans-serif;
+  --weight: 700;
+  --tracking: -.072em;
+  --radius: 999px;
+  --focus: 52% 55%;
+}
+
+.blue-hour-pool .hero-inner { position: relative; display: grid; align-items: end; isolation: isolate; min-height: 565px; }
+.blue-hour-pool .hero-text { position: relative; color: var(--hero-ink); background: var(--hero-bg); width: min(47%, 650px); margin: var(--gutter); padding: clamp(26px, 4vw, 58px); }
+.blue-hour-pool h1 { font-size: clamp(2.35rem, 5vw, 5.2rem); }
+.blue-hour-pool .media { position: absolute; inset: 0; z-index: -1; }
+@media (max-width: 920px) {
+  .blue-hour-pool .hero-inner { min-height: 480px; }
+  .blue-hour-pool .hero-text { width: min(58%, 590px); }
+}
+@media (max-width: 730px) {
+  .blue-hour-pool .hero-inner { min-height: 0; }
+  .blue-hour-pool .hero-text { width: auto; margin: 0; padding: 30px var(--gutter); }
+  .blue-hour-pool .media { position: static; aspect-ratio: 1.55; }
+}
+
+.blue-hour-pool { --book-bg: #19484a; --guide-bg: #d4eee7; }
+@media (min-width: 731px) { .blue-hour-pool .hero-text { align-self: center; border-radius: 0 60px 60px 0; margin-left: 0; } }

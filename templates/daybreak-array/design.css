@@ -1,0 +1,26 @@
+/* Daybreak Array */
+.daybreak-array {
+  --paper: #fff4e8;
+  --ink: #4c2413;
+  --wash: #f2dfc8;
+  --action: #a74111;
+  --action-ink: #fff8f1;
+  --hero-bg: #ffe6c3;
+  --hero-ink: #4c2413;
+  --display: Avenir Next, Avenir, system-ui, sans-serif;
+  --weight: 700;
+  --tracking: -.076em;
+  --radius: 999px;
+  --focus: 51% 59%;
+}
+
+.daybreak-array .hero-inner { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); align-items: center; width: var(--frame); margin-inline: auto; padding-block: clamp(27px, 7vw, 102px); gap: clamp(22px, 7vw, 110px); }
+.daybreak-array .media { aspect-ratio: var(--ratio, 1.04); border-radius: var(--photo-radius, 40% 40% 4px 4px); }
+.daybreak-array .area { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+@media (max-width: 730px) {
+  .daybreak-array .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .daybreak-array .media { width: 100%; aspect-ratio: var(--ratio-mobile, 1.45); }
+}
+
+.daybreak-array { --ratio: 1.06; --photo-radius: 50% 50% 16px 16px; --book-bg: #8d3c18; }
+.daybreak-array .hero-text p { max-width: 39ch; }

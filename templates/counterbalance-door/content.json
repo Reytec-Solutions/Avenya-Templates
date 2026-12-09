@@ -1,0 +1,30 @@
+{
+  "brand_name": "Counterbalance Door",
+  "headline": "A door you can count on every morning.",
+  "introduction": "We check noisy, unreliable and stuck garage doors and explain the hardware or opener options that fit the opening.",
+  "about": "Tell us whether the door stopped partway, reversed or failed to move at all.",
+  "email": "service@counterbalance-door.example",
+  "phone": "(414) 555-0129",
+  "address": "Milwaukee, WI",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A sectional garage door and track inside a modern workshop",
+  "accent_color": "#a83e2a",
+  "services": [
+    {
+      "name": "Door diagnostics",
+      "description": "Inspect accessible tracks, rollers and movement symptoms.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Opener assessment",
+      "description": "Check control, sensor and drive behavior before recommending replacement.",
+      "icon": "tools"
+    },
+    {
+      "name": "Door replacement",
+      "description": "Measure the opening and confirm headroom and access needs.",
+      "icon": "installation"
+    }
+  ]
+}

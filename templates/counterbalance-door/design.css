@@ -1,0 +1,29 @@
+/* Counterbalance Door */
+.counterbalance-door {
+  --paper: #f2efea;
+  --ink: #301d18;
+  --wash: #e9dfd4;
+  --action: #a83e2a;
+  --action-ink: #fff9f3;
+  --hero-bg: #362621;
+  --hero-ink: #fff6e7;
+  --display: Impact, Haettenschweiler, Arial Narrow, sans-serif;
+  --weight: 500;
+  --tracking: -.02em;
+  --radius: 2px;
+  --focus: 62% 43%;
+}
+
+.counterbalance-door .hero-inner { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); min-height: min(52vw, 622px); }
+.counterbalance-door .hero-text { grid-column: 2; grid-row: 1; padding: clamp(26px, 6vw, 100px) var(--gutter); }
+.counterbalance-door .media { grid-column: 1; grid-row: 1; }
+.counterbalance-door .area { font-family: var(--label); }
+@media (max-width: 730px) {
+  .counterbalance-door .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .counterbalance-door .hero-text, .counterbalance-door .media { grid-column: auto; grid-row: auto; }
+  .counterbalance-door .media { aspect-ratio: 1.6; }
+}
+
+.counterbalance-door { --book-bg: #362621; --label: ui-monospace, monospace; }
+.counterbalance-door .hero .hero-text h1 { text-transform: uppercase; }
+@media (min-width: 731px) { .counterbalance-door .hero-inner { min-height: 585px; } }

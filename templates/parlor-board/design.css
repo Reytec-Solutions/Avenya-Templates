@@ -1,0 +1,29 @@
+/* Parlor Board */
+.parlor-board {
+  --paper: #f7f1e4;
+  --ink: #3d2c22;
+  --wash: #efe5d2;
+  --action: #795029;
+  --action-ink: #fffaef;
+  --hero-bg: #e7d8be;
+  --hero-ink: #3d2c22;
+  --display: Baskerville, Georgia, serif;
+  --weight: 600;
+  --tracking: -.052em;
+  --radius: 0px;
+  --focus: 51% 50%;
+}
+
+.parlor-board .hero-inner { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); grid-template-areas: "image copy"; width: var(--frame); margin: 0 auto; gap: clamp(26px, 7vw, 108px); padding-block: clamp(32px, 5vw, 78px); align-items: center; }
+.parlor-board .hero-text { grid-area: copy; }
+.parlor-board .media { grid-area: image; aspect-ratio: .94; border-radius: var(--photo-radius, 0); }
+.parlor-board .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 730px) {
+  .parlor-board .hero-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "image"; }
+  .parlor-board .media { aspect-ratio: 1.48; }
+  .parlor-board .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.parlor-board { --photo-radius: 48% 48% 0 0; --book-bg: #593c29; }
+.parlor-board .hero .media { border: 8px double #8a674e; }
+.parlor-board .guide-essay article:first-child { background: var(--paper); }

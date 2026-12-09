@@ -1,0 +1,33 @@
+/* Roofline Mechanical */
+.roofline-mechanical {
+  --paper: #efefed;
+  --ink: #222623;
+  --wash: #dedfdb;
+  --action: #e4ebdf;
+  --action-ink: #262d27;
+  --hero-bg: #272b28;
+  --hero-ink: #f9f8f2;
+  --display: Arial Narrow, Arial, sans-serif;
+  --weight: 800;
+  --tracking: -.054em;
+  --radius: 0px;
+  --focus: 55% 57%;
+}
+
+.roofline-mechanical .hero-inner { position: relative; display: grid; align-items: end; isolation: isolate; min-height: 565px; }
+.roofline-mechanical .hero-text { position: relative; color: var(--hero-ink); background: var(--hero-bg); width: min(47%, 650px); margin: var(--gutter); padding: clamp(26px, 4vw, 58px); }
+.roofline-mechanical h1 { font-size: clamp(2.35rem, 5vw, 5.2rem); }
+.roofline-mechanical .media { position: absolute; inset: 0; z-index: -1; }
+@media (max-width: 920px) {
+  .roofline-mechanical .hero-inner { min-height: 480px; }
+  .roofline-mechanical .hero-text { width: min(58%, 590px); }
+}
+@media (max-width: 730px) {
+  .roofline-mechanical .hero-inner { min-height: 0; }
+  .roofline-mechanical .hero-text { width: auto; margin: 0; padding: 30px var(--gutter); }
+  .roofline-mechanical .media { position: static; aspect-ratio: 1.55; }
+}
+
+.roofline-mechanical { --book-bg: #272b28; --mark: #566a52; }
+.roofline-mechanical .hero .media { filter: grayscale(.85); }
+@media (min-width: 731px) { .roofline-mechanical .hero-text { align-self: end; margin-bottom: 0; } }

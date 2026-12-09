@@ -1,0 +1,30 @@
+{
+  "brand_name": "Daybreak Array",
+  "headline": "Find your roof’s solar fit.",
+  "introduction": "Start with shade, roof condition and your panel. We help you see whether your home is ready for an array.",
+  "about": "Monthly use helps frame a conversation about system sizing and which loads matter most.",
+  "email": "service@daybreak-array.example",
+  "phone": "(520) 555-0110",
+  "address": "Tucson, AZ",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Small rooftop solar array on a contemporary home",
+  "accent_color": "#a74111",
+  "services": [
+    {
+      "name": "Solar readiness review",
+      "description": "Look at roof orientation, access and electrical capacity.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Interconnection prep",
+      "description": "Identify panel and metering details needed for utility review.",
+      "icon": "tools"
+    },
+    {
+      "name": "Battery planning",
+      "description": "Discuss essential loads and reasonable equipment locations.",
+      "icon": "installation"
+    }
+  ]
+}

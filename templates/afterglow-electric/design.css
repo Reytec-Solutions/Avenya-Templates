@@ -1,0 +1,29 @@
+/* Afterglow Electric */
+.afterglow-electric {
+  --paper: #f4e9d9;
+  --ink: #37251b;
+  --wash: #ede0cc;
+  --action: #714823;
+  --action-ink: #fff2d6;
+  --hero-bg: #33241e;
+  --hero-ink: #fff2da;
+  --display: Didot, Bodoni MT, Georgia, serif;
+  --weight: 500;
+  --tracking: -.05em;
+  --radius: 0px;
+  --focus: 52% 38%;
+}
+
+.afterglow-electric .hero-inner { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); grid-template-areas: "image copy"; width: var(--frame); margin: 0 auto; gap: clamp(26px, 7vw, 108px); padding-block: clamp(32px, 5vw, 78px); align-items: center; }
+.afterglow-electric .hero-text { grid-area: copy; }
+.afterglow-electric .media { grid-area: image; aspect-ratio: .94; border-radius: var(--photo-radius, 0); }
+.afterglow-electric .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 730px) {
+  .afterglow-electric .hero-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "image"; }
+  .afterglow-electric .media { aspect-ratio: 1.48; }
+  .afterglow-electric .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.afterglow-electric { --book-bg: #483021; --guide-bg: #f4e9d9; }
+.afterglow-electric .hero .media { aspect-ratio: .79; }
+@media (max-width: 730px) { .afterglow-electric .hero .media { aspect-ratio: 1.55; } }

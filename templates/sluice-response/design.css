@@ -1,0 +1,29 @@
+/* Sluice Response */
+.sluice-response {
+  --paper: #faf4e5;
+  --ink: #1b201d;
+  --wash: #ece3d1;
+  --action: #f5d33e;
+  --action-ink: #161b17;
+  --hero-bg: #171c19;
+  --hero-ink: #fff6dd;
+  --display: Arial Black, Arial, sans-serif;
+  --weight: 650;
+  --tracking: -.07em;
+  --radius: 0px;
+  --focus: 63% 45%;
+}
+
+.sluice-response .mast-bg { background: var(--action); color: var(--action-ink); }
+.sluice-response .mast .button { background: var(--action-ink); color: var(--action); }
+.sluice-response .brand-dot { background: currentColor; }
+.sluice-response .hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .81fr); min-height: min(57vw, 646px); }
+.sluice-response .hero-text { padding: clamp(36px, 6vw, 94px) var(--gutter); }
+.sluice-response .media { min-height: 100%; }
+.sluice-response .area { border-top: 1px solid var(--line); padding-top: 10px; }
+@media (max-width: 730px) {
+  .sluice-response .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .sluice-response .media { min-height: 0; aspect-ratio: 1.65; }
+}
+
+.sluice-response { --band: #f5d33e; --book-bg: #222820; --label: ui-monospace, monospace; }

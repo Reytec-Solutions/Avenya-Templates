@@ -1,0 +1,26 @@
+/* Courtyard Desk */
+.courtyard-desk {
+  --paper: #f2f4e9;
+  --ink: #263c31;
+  --wash: #e0ebdc;
+  --action: #2b523d;
+  --action-ink: #faffea;
+  --hero-bg: #e0e9dd;
+  --hero-ink: #263c31;
+  --display: Georgia, serif;
+  --weight: 600;
+  --tracking: -.053em;
+  --radius: 6px;
+  --focus: 55% 48%;
+}
+
+.courtyard-desk .hero-inner { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); align-items: center; width: var(--frame); margin-inline: auto; padding-block: clamp(27px, 7vw, 102px); gap: clamp(22px, 7vw, 110px); }
+.courtyard-desk .media { aspect-ratio: var(--ratio, 1.04); border-radius: var(--photo-radius, 40% 40% 4px 4px); }
+.courtyard-desk .area { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+@media (max-width: 730px) {
+  .courtyard-desk .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .courtyard-desk .media { width: 100%; aspect-ratio: var(--ratio-mobile, 1.45); }
+}
+
+.courtyard-desk { --ratio: 1.1; --photo-radius: 2px 2px 120px 2px; --book-bg: #2b523d; }
+.courtyard-desk .mast .brand { letter-spacing: -.025em; }

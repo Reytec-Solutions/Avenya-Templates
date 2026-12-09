@@ -1,0 +1,30 @@
+{
+  "brand_name": "One Room Climate",
+  "headline": "Give the new room its own weather.",
+  "introduction": "We plan compact ductless systems for detached offices, converted garages and rooms distant from existing ducts.",
+  "about": "A floor sketch and a note about computers, exercise equipment or afternoon sun help narrow the options.",
+  "email": "service@one-room-climate.example",
+  "phone": "(512) 555-0117",
+  "address": "Austin, TX",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Ductless HVAC wall unit installed in a studio loft",
+  "accent_color": "#772943",
+  "services": [
+    {
+      "name": "Room load review",
+      "description": "Discuss insulation, windows and how the room is used.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Indoor and outdoor placement",
+      "description": "Map an unobtrusive unit position and viable line route.",
+      "icon": "tools"
+    },
+    {
+      "name": "Mini-split servicing",
+      "description": "Clean accessible components and investigate reduced output.",
+      "icon": "installation"
+    }
+  ]
+}

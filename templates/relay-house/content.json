@@ -1,0 +1,30 @@
+{
+  "brand_name": "Relay House",
+  "headline": "Let’s find out what tripped.",
+  "introduction": "We trace the affected circuit and explain what can be tested, repaired or replaced in a single visit.",
+  "about": "Tell us which appliance or room was in use and whether the breaker trips immediately or after a delay.",
+  "email": "service@relay-house.example",
+  "phone": "(919) 555-0106",
+  "address": "Raleigh, NC",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Electrical technician inspecting a residential breaker panel",
+  "accent_color": "#231431",
+  "services": [
+    {
+      "name": "Breaker fault finding",
+      "description": "Log what trips and test the suspect circuit where accessible.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Socket and switch repairs",
+      "description": "Check faulty devices and connections, then agree on replacement.",
+      "icon": "tools"
+    },
+    {
+      "name": "Panel assessments",
+      "description": "Review labeling, spare space and visible condition.",
+      "icon": "installation"
+    }
+  ]
+}

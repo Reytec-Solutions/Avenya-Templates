@@ -1,0 +1,30 @@
+{
+  "brand_name": "Circuit Foundry",
+  "headline": "Schedule the outage before it schedules you.",
+  "introduction": "We work with maintenance leads to plan access, isolation and handback around production requirements.",
+  "about": "Identify the line, preferred shutdown period and any areas that must retain power.",
+  "email": "service@circuit-foundry.example",
+  "phone": "(614) 555-0109",
+  "address": "Columbus, OH",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Industrial electrical switchgear in a manufacturing corridor",
+  "accent_color": "#a34525",
+  "services": [
+    {
+      "name": "Distribution maintenance",
+      "description": "Inspect accessible switchgear and prioritize follow-up by condition.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Shutdown coordination",
+      "description": "Agree on isolation boundaries and restart dependencies.",
+      "icon": "tools"
+    },
+    {
+      "name": "Equipment connections",
+      "description": "Review supply requirements and routing for new machines.",
+      "icon": "installation"
+    }
+  ]
+}

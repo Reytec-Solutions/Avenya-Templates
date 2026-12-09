@@ -1,0 +1,30 @@
+{
+  "brand_name": "Afterglow Electric",
+  "headline": "Make the room work after dark.",
+  "introduction": "We fit and tune lighting for dining, reading and everyday use, with fixtures and controls that suit the way you live.",
+  "about": "Show us where you read, cook or host and which existing light feels too harsh.",
+  "email": "service@afterglow-electric.example",
+  "phone": "(720) 555-0107",
+  "address": "Denver, CO",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A softly lit dining room with layered pendants",
+  "accent_color": "#714823",
+  "services": [
+    {
+      "name": "Lighting installation",
+      "description": "Position and connect pendants, sconces and task lights.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Dimming and controls",
+      "description": "Match controls to the lamps and scenes you actually use.",
+      "icon": "tools"
+    },
+    {
+      "name": "Renovation wiring",
+      "description": "Agree on placement with your designer before surfaces close.",
+      "icon": "installation"
+    }
+  ]
+}

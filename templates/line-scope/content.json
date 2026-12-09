@@ -1,0 +1,30 @@
+{
+  "brand_name": "Line Scope",
+  "headline": "See what’s stopping the flow.",
+  "introduction": "A drain camera helps distinguish roots, displaced joints and buildup. We explain what we can see before you approve a repair.",
+  "about": "Tell us which fixtures back up together and whether a previous crew left any footage.",
+  "email": "service@line-scope.example",
+  "phone": "(916) 555-0102",
+  "address": "Sacramento, CA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Orange drain inspection reel beside a sewer access point",
+  "accent_color": "#972f16",
+  "services": [
+    {
+      "name": "Camera inspections",
+      "description": "Trace accessible waste lines and document visible defects.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Mainline clearing",
+      "description": "Restore flow and check whether an obstruction is likely to return.",
+      "icon": "tools"
+    },
+    {
+      "name": "Spot repair planning",
+      "description": "Use footage and location markers to discuss repair access.",
+      "icon": "installation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/* North Window Heat */
+.north-window-heat {
+  --paper: #eff1ee;
+  --ink: #1c333d;
+  --wash: #e4edef;
+  --action: #244b60;
+  --action-ink: #f7ffff;
+  --hero-bg: #e0eff0;
+  --hero-ink: #1c333d;
+  --display: Avenir Next, Avenir, system-ui, sans-serif;
+  --weight: 700;
+  --tracking: -.062em;
+  --radius: 2px;
+  --focus: 62% 55%;
+}
+
+.north-window-heat .mast-bg { border-bottom-color: transparent; }
+.north-window-heat .hero-inner { display: grid; gap: clamp(25px, 4vw, 62px); padding-top: clamp(28px, 5vw, 80px); }
+.north-window-heat .hero-text { justify-items: center; text-align: center; padding-inline: var(--gutter); gap: 16px; }
+.north-window-heat h1 { --headline-width: 20ch; }
+.north-window-heat .media { width: var(--frame); margin: 0 auto; aspect-ratio: var(--ratio, 2.4); border-radius: var(--photo-radius, 0); }
+.north-window-heat .book-inner { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); }
+@media (max-width: 730px) {
+  .north-window-heat .media { aspect-ratio: var(--ratio-mobile, 1.42); }
+  .north-window-heat .book-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+.north-window-heat { --ratio: 2.08; --ratio-mobile: 1.55; --photo-radius: 7px; --book-bg: #234653; }
+@media (min-width: 731px) { .north-window-heat .hero-text { width: var(--frame); margin: auto; padding: 0; justify-items: start; text-align: left; } }

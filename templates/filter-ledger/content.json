@@ -1,0 +1,30 @@
+{
+  "brand_name": "Filter Ledger",
+  "headline": "Put maintenance on the calendar.",
+  "introduction": "A seasonal visit gives you a record of what was checked, what is wearing and what can wait.",
+  "about": "We record labels, filter sizes and equipment access so future visits take less guesswork.",
+  "email": "service@filter-ledger.example",
+  "phone": "(412) 555-0114",
+  "address": "Pittsburgh, PA",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "A technician replacing a pleated HVAC filter",
+  "accent_color": "#113584",
+  "services": [
+    {
+      "name": "Spring cooling checks",
+      "description": "Inspect accessible components before the first hot spell.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Autumn heating checks",
+      "description": "Review start-up and note items that need attention before winter.",
+      "icon": "tools"
+    },
+    {
+      "name": "Filter records",
+      "description": "Confirm each size and keep a simple replacement schedule.",
+      "icon": "installation"
+    }
+  ]
+}

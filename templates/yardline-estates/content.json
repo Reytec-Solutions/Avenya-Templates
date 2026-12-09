@@ -1,0 +1,30 @@
+{
+  "brand_name": "Yardline Estates",
+  "headline": "Keep every bay accessible.",
+  "introduction": "We give tenants and owners one place to log shared-yard repairs, access issues and building maintenance.",
+  "about": "Provide a bay number, nearest access gate and description of what is blocked or broken.",
+  "email": "service@yardline-estates.example",
+  "phone": "(816) 555-0121",
+  "address": "Kansas City, MO",
+  "country": "United States",
+  "logo_url": "",
+  "hero_image_alt": "Multi-tenant industrial property with clear loading bays",
+  "accent_color": "#85344e",
+  "services": [
+    {
+      "name": "Common-area maintenance",
+      "description": "Coordinate lighting, drainage and driving-surface repairs.",
+      "icon": "inspection"
+    },
+    {
+      "name": "Loading bay coordination",
+      "description": "Schedule access with the affected tenant and vendors.",
+      "icon": "tools"
+    },
+    {
+      "name": "Contractor oversight",
+      "description": "Log attendance, scope and outstanding site work.",
+      "icon": "installation"
+    }
+  ]
+}
