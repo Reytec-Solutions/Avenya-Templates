@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Solar readiness",
+    "slug": "solar-readiness",
+    "heading": "Before the array",
+    "introduction": "Review roof suitability, electrical readiness and the information needed for a solar connection before choosing equipment.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "Your brief",
+    "slug": "your-brief",
+    "heading": "Prepare for a solar readiness review",
+    "introduction": "A bill, a site description and a few practical constraints give the first discussion a useful starting point.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "bring-a-recent-bill",
+        "heading": "Bring a recent bill",
+        "body": "Monthly use helps frame a conversation about system sizing and which loads matter most."
+      },
+      {
+        "id": "check-the-roof-first",
+        "heading": "Check the roof first",
+        "body": "Tell us about shade, a future reroof or any association rules before an assessment."
+      },
+      {
+        "id": "mention-planned-roof-work",
+        "heading": "Mention planned roof work",
+        "body": "Include any planned reroofing, extensions or changes to electricity use in the initial brief."
+      }
+    ]
+  },
+  "booking_action": "Request a readiness check",
+  "booking_nav": "Request a visit",
+  "paper": "#fff4e8",
+  "ink": "#4c2413"
+}

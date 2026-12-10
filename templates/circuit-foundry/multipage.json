@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Plant services",
+    "slug": "plant-services",
+    "heading": "Electrical maintenance scope",
+    "introduction": "From distribution maintenance to shutdown coordination, scope the work against the affected lines, access window and handback requirements.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Shutdowns",
+    "slug": "shutdowns",
+    "heading": "Planning a plant shutdown",
+    "introduction": "Use this guide to prepare the scope with the people who operate the line and sign it back into service.",
+    "style": "guide-matrix",
+    "items": [
+      {
+        "id": "give-us-the-operating-window",
+        "heading": "Give us the operating window",
+        "body": "Identify the line, preferred shutdown period and any areas that must retain power."
+      },
+      {
+        "id": "plan-the-handback",
+        "heading": "Plan the handback",
+        "body": "Agree who verifies restart conditions and receives test records before the outage begins."
+      },
+      {
+        "id": "name-the-handback-contact",
+        "heading": "Name the handback contact",
+        "body": "Identify who can confirm the production window and who should receive the completion record."
+      }
+    ]
+  },
+  "booking_action": "Brief an electrical lead",
+  "booking_nav": "Request a visit",
+  "paper": "#f0eee7",
+  "ink": "#282926"
+}

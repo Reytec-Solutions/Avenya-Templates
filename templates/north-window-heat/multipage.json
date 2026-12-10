@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Heat pumps",
+    "slug": "heat-pumps",
+    "heading": "Heating that fits the house",
+    "introduction": "A heat pump assessment starts with room-by-room comfort, then considers zoning and the equipment that fits the house.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Your home",
+    "slug": "your-home",
+    "heading": "Prepare for a home heating assessment",
+    "introduction": "Bring your notes about cold rooms, daily routines and where equipment could sensibly fit.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "begin-with-the-cold-rooms",
+        "heading": "Begin with the cold rooms",
+        "body": "Tell us which rooms are difficult to heat and how you handle overnight temperatures today."
+      },
+      {
+        "id": "fit-around-the-house",
+        "heading": "Fit around the house",
+        "body": "We look at indoor head locations and outdoor clearances before putting a system on paper."
+      },
+      {
+        "id": "bring-a-recent-energy-bill",
+        "heading": "Bring a recent energy bill",
+        "body": "A recent statement and your usual thermostat schedule help put the comfort discussion in context."
+      }
+    ]
+  },
+  "booking_action": "Book a home assessment",
+  "booking_nav": "Request a visit",
+  "paper": "#eff1ee",
+  "ink": "#1c333d"
+}

@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Drying services",
+    "slug": "drying-services",
+    "heading": "Drying and documentation",
+    "introduction": "Assessment, equipment setup and follow-up checks each answer a different question about moisture and drying progress.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "Before assessment",
+    "slug": "before-assessment",
+    "heading": "Before the moisture assessment",
+    "introduction": "Record the rooms affected, when the water was first seen and any changes since then.",
+    "style": "guide-quote",
+    "items": [
+      {
+        "id": "tell-us-when-it-started",
+        "heading": "Tell us when it started",
+        "body": "Share when water was found, how long it may have run and which rooms are affected."
+      },
+      {
+        "id": "give-equipment-room",
+        "heading": "Give equipment room",
+        "body": "We’ll confirm access and discuss whether the area can still be used during drying."
+      },
+      {
+        "id": "keep-the-job-references-together",
+        "heading": "Keep the job references together",
+        "body": "Bring any existing incident reference and the property contact who can arrange access for follow-up readings."
+      }
+    ]
+  },
+  "booking_action": "Request an assessment",
+  "booking_nav": "Call the desk",
+  "paper": "#edf1f0",
+  "ink": "#193049"
+}

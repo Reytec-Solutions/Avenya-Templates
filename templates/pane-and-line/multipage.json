@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Glass services",
+    "slug": "glass-services",
+    "heading": "Glass care by site",
+    "introduction": "Choose storefront, recurring or access-specific cleaning around customer traffic and the hours the glass is easiest to reach.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "First quote",
+    "slug": "first-quote",
+    "heading": "Preparing a storefront glass quote",
+    "introduction": "Walk the frontage once with opening hours, entry points and the areas customers use in mind.",
+    "style": "guide-quote",
+    "items": [
+      {
+        "id": "walk-the-frontage",
+        "heading": "Walk the frontage",
+        "body": "Send a clear photo of the glass, awnings and obstructions before we price the work."
+      },
+      {
+        "id": "pick-a-quieter-window",
+        "heading": "Pick a quieter window",
+        "body": "Mention deliveries or display changes that may affect access."
+      },
+      {
+        "id": "flag-interior-obstructions",
+        "heading": "Flag interior obstructions",
+        "body": "Tell us which displays sit against the glass and when staff can provide interior access."
+      }
+    ]
+  },
+  "booking_action": "Request a glass cleaning quote",
+  "booking_nav": "Request a visit",
+  "paper": "#edf5f5",
+  "ink": "#163641"
+}

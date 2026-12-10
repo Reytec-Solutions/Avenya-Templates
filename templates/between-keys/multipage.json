@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Unit turnover",
+    "slug": "unit-turnover",
+    "heading": "The turnover checklist",
+    "introduction": "Give the outgoing tenancy, planned access and incoming move-in one shared timetable. Each service picks up a different part of the turnover.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "The handover",
+    "slug": "the-handover",
+    "heading": "Plan the handover between tenants",
+    "introduction": "Once a move-out date is set, these details help us prepare a useful vacancy walk.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "start-with-the-key-handoff",
+        "heading": "Start with the key handoff",
+        "body": "Tell us when the unit will be vacant and which access method the team should use."
+      },
+      {
+        "id": "prioritize-the-list",
+        "heading": "Prioritize the list",
+        "body": "We flag items that may affect showings or require more time before move-in."
+      },
+      {
+        "id": "mark-the-fixed-dates",
+        "heading": "Mark the fixed dates",
+        "body": "Share the key-return and incoming occupancy dates so approvals and visits can be sequenced around them."
+      }
+    ]
+  },
+  "booking_action": "Schedule a vacancy walk",
+  "booking_nav": "Request a visit",
+  "paper": "#f1f2ff",
+  "ink": "#21215b"
+}

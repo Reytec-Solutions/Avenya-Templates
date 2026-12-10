@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Maintenance",
+    "slug": "maintenance",
+    "heading": "Scope the work",
+    "introduction": "Coordinate commercial plumbing maintenance, planned shutdowns and repairs around the people who keep the building running.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Site access",
+    "slug": "site-access",
+    "heading": "Preparing a commercial plumbing visit",
+    "introduction": "A site contact, access route and operating window help the team organize work in an occupied building.",
+    "style": "guide-matrix",
+    "items": [
+      {
+        "id": "start-with-the-shutdown-window",
+        "heading": "Start with the shutdown window",
+        "body": "Send building access requirements, affected zones and any tenant notice period."
+      },
+      {
+        "id": "one-contact-for-the-site",
+        "heading": "One contact for the site",
+        "body": "We agree who can authorize changes and who should receive the closeout notes."
+      },
+      {
+        "id": "note-the-areas-that-must-stay-open",
+        "heading": "Note the areas that must stay open",
+        "body": "Mark trading hours and any sensitive spaces so the site lead can discuss phasing before the visit."
+      }
+    ]
+  },
+  "booking_action": "Scope a site visit",
+  "booking_nav": "Request a visit",
+  "paper": "#eef1f0",
+  "ink": "#172c35"
+}

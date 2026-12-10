@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Estate support",
+    "slug": "estate-support",
+    "heading": "Estate support",
+    "introduction": "Coordinate shared-yard maintenance, access repairs and tenant issues by bay, route and operational window.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "Site details",
+    "slug": "site-details",
+    "heading": "Preparing an industrial estate site brief",
+    "introduction": "A bay reference and a marked route help the team locate the issue without disrupting other tenants.",
+    "style": "guide-matrix",
+    "items": [
+      {
+        "id": "identify-the-bay",
+        "heading": "Identify the bay",
+        "body": "Provide a bay number, nearest access gate and description of what is blocked or broken."
+      },
+      {
+        "id": "plan-around-deliveries",
+        "heading": "Plan around deliveries",
+        "body": "Tell us when the yard is busiest so we can suggest a suitable access window."
+      },
+      {
+        "id": "share-the-delivery-pattern",
+        "heading": "Share the delivery pattern",
+        "body": "Identify busy loading periods and the tenant contact who can coordinate access at that time."
+      }
+    ]
+  },
+  "booking_action": "Log a site issue",
+  "booking_nav": "Request a visit",
+  "paper": "#f6ece8",
+  "ink": "#3b2630"
+}

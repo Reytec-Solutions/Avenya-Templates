@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "EV charging",
+    "slug": "ev-charging",
+    "heading": "From panel to parking",
+    "introduction": "Plan the charger location, likely cable route and installation scope around the vehicle’s normal parking space.",
+    "style": "strip-services"
+  },
+  "guide": {
+    "page": "Survey details",
+    "slug": "survey-details",
+    "heading": "Before the charger survey",
+    "introduction": "Photos taken from normal floor level and a description of parking arrangements help us plan the survey.",
+    "style": "guide-check",
+    "items": [
+      {
+        "id": "send-three-photos",
+        "heading": "Send three photos",
+        "body": "Show the electrical panel, the parking bay and the route between them."
+      },
+      {
+        "id": "know-the-site-constraints",
+        "heading": "Know the site constraints",
+        "body": "Share any landlord approval requirements or planned vehicle deliveries when you enquire."
+      },
+      {
+        "id": "check-parking-permission",
+        "heading": "Check parking permission",
+        "body": "For shared parking, bring the owner or association contact and any written installation conditions."
+      }
+    ]
+  },
+  "booking_action": "Check charger fit",
+  "booking_nav": "Request a visit",
+  "paper": "#eff0dd",
+  "ink": "#1c2419"
+}

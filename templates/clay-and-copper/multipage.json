@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Plumbing work",
+    "slug": "plumbing-work",
+    "heading": "The work behind the finishes",
+    "introduction": "Explore the plumbing behind the room, from the first rough-in through fixture placement and wet-room drainage.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Planning the room",
+    "slug": "planning-the-room",
+    "heading": "Planning your bathroom remodel",
+    "introduction": "Bring the decisions already made and the questions still open. We can work through the room in build order.",
+    "style": "guide-essay",
+    "items": [
+      {
+        "id": "bring-the-floor-plan",
+        "heading": "Bring the floor plan",
+        "body": "A rough sketch, fixture shortlist or set of room photos is enough to start the conversation."
+      },
+      {
+        "id": "work-with-your-builder",
+        "heading": "Work with your builder",
+        "body": "We agree on access, rough-in dates and final connections while the schedule can still move."
+      },
+      {
+        "id": "keep-the-fixture-references",
+        "heading": "Keep the fixture references",
+        "body": "Bring model numbers or product links for anything you have chosen so the connections can be checked against the plan."
+      }
+    ]
+  },
+  "booking_action": "Plan a consultation",
+  "booking_nav": "Request a visit",
+  "paper": "#f4f2e8",
+  "ink": "#29392c"
+}

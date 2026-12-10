@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Door services",
+    "slug": "door-services",
+    "heading": "Door and opener work",
+    "introduction": "We can assess movement problems, opener behavior and recurring maintenance needs. Describe what you saw from a safe distance.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "Questions",
+    "slug": "questions",
+    "heading": "Before the garage door visit",
+    "introduction": "A short description of the last normal movement helps us prepare for a door assessment.",
+    "style": "guide-qa",
+    "items": [
+      {
+        "id": "describe-the-last-movement",
+        "heading": "Describe the last movement",
+        "body": "Tell us whether the door stopped partway, reversed or failed to move at all."
+      },
+      {
+        "id": "prepare-clear-access",
+        "heading": "Prepare clear access",
+        "body": "If the door is stuck, mention any parked vehicle and keep the opening clear."
+      },
+      {
+        "id": "include-the-opener-model",
+        "heading": "Include the opener model",
+        "body": "If you have the manual or a previous invoice, its model details help us identify the equipment before arrival."
+      }
+    ]
+  },
+  "booking_action": "Request a door visit",
+  "booking_nav": "Request a visit",
+  "paper": "#f2efea",
+  "ink": "#301d18"
+}

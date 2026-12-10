@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Outdoor lighting",
+    "slug": "outdoor-lighting",
+    "heading": "Light the route",
+    "introduction": "Plan route, planting and architectural lighting around the spaces used after dark and the views from inside the home.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "At dusk",
+    "slug": "at-dusk",
+    "heading": "Plan a walk through the garden at dusk",
+    "introduction": "Walk the usual routes and look at the garden from the windows before choosing the lighting positions.",
+    "style": "guide-essay",
+    "items": [
+      {
+        "id": "walk-the-route-at-dusk",
+        "heading": "Walk the route at dusk",
+        "body": "Tell us where you arrive after dark and which neighboring windows need to stay unlit."
+      },
+      {
+        "id": "keep-future-planting-in-mind",
+        "heading": "Keep future planting in mind",
+        "body": "We plan cable routes and fixture access around beds you expect to change."
+      },
+      {
+        "id": "point-out-your-neighbours-windows",
+        "heading": "Point out your neighbours’ windows",
+        "body": "Mark the boundaries and views that need screening so the lighting brief accounts for nearby homes."
+      }
+    ]
+  },
+  "booking_action": "Plan a dusk visit",
+  "booking_nav": "Request a visit",
+  "paper": "#101f33",
+  "ink": "#eef5ff"
+}

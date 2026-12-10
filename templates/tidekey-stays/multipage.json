@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Rental services",
+    "slug": "rental-services",
+    "heading": "Between each stay",
+    "introduction": "Coordinate changeovers, property checks and guest-ready resets around the time between bookings.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Changeovers",
+    "slug": "changeovers",
+    "heading": "Planning the next changeover",
+    "introduction": "Use the departure and arrival times to agree on access, priorities and who can approve an exception.",
+    "style": "guide-steps",
+    "items": [
+      {
+        "id": "tell-us-the-changeover-window",
+        "heading": "Tell us the changeover window",
+        "body": "Share checkout, check-in and whether keys or codes change between guests."
+      },
+      {
+        "id": "know-what-was-reset",
+        "heading": "Know what was reset",
+        "body": "We report checklist completion and flag items that need an owner decision."
+      },
+      {
+        "id": "name-the-completion-contact",
+        "heading": "Name the completion contact",
+        "body": "Tell the team who should receive the handover note before the next guest arrives."
+      }
+    ]
+  },
+  "booking_action": "Plan your changeovers",
+  "booking_nav": "Request a visit",
+  "paper": "#faf0df",
+  "ink": "#463427"
+}

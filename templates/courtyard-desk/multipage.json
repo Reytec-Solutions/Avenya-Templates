@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Resident services",
+    "slug": "resident-services",
+    "heading": "How we help",
+    "introduction": "Send apartment repairs, shared-area issues and access requests to the right part of the property team.",
+    "style": "grid-services"
+  },
+  "guide": {
+    "page": "Before sending",
+    "slug": "before-sending",
+    "heading": "How to request an apartment repair",
+    "introduction": "Tell us where the issue is and how the team can reach it without interrupting the rest of the building.",
+    "style": "guide-check",
+    "items": [
+      {
+        "id": "requesting-an-apartment-repair",
+        "heading": "Requesting an apartment repair",
+        "body": "Include your building, unit and the best contact route for arranging access."
+      },
+      {
+        "id": "common-areas-and-access",
+        "heading": "Common areas and access",
+        "body": "Mention the nearest entrance or landmark when reporting a shared-space problem."
+      },
+      {
+        "id": "choose-a-contact-for-access",
+        "heading": "Choose a contact for access",
+        "body": "Give the team a contact name and a suitable access window when the issue is inside an occupied home."
+      }
+    ]
+  },
+  "booking_action": "Send a property request",
+  "booking_nav": "Request a visit",
+  "paper": "#f2f4e9",
+  "ink": "#263c31"
+}

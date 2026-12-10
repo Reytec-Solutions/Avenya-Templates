@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Tune-ups",
+    "slug": "tune-ups",
+    "heading": "The seasonal ledger",
+    "introduction": "Plan heating and cooling checks season by season, with a record of what was inspected and what needs attention next.",
+    "style": "table-services"
+  },
+  "guide": {
+    "page": "Visit records",
+    "slug": "visit-records",
+    "heading": "What goes in the maintenance record",
+    "introduction": "A short history makes it easier to compare this season’s visit with the last one.",
+    "style": "guide-matrix",
+    "items": [
+      {
+        "id": "first-visit",
+        "heading": "First visit",
+        "body": "We record labels, filter sizes and equipment access so future visits take less guesswork."
+      },
+      {
+        "id": "after-each-visit",
+        "heading": "After each visit",
+        "body": "You receive a service note with findings and suggested timing for any follow-up."
+      },
+      {
+        "id": "keep-the-follow-up-date",
+        "heading": "Keep the follow-up date",
+        "body": "Record the suggested follow-up alongside the equipment reference so the next visit starts with the right context."
+      }
+    ]
+  },
+  "booking_action": "Arrange seasonal service",
+  "booking_nav": "Request a visit",
+  "paper": "#f4f6fb",
+  "ink": "#142552"
+}

@@ -1,0 +1,37 @@
+{
+  "services": {
+    "page": "Airflow services",
+    "slug": "airflow-services",
+    "heading": "Home airflow services",
+    "introduction": "Room measurements, airflow reviews and ventilation work can help explain why parts of the same home feel different.",
+    "style": "list-services"
+  },
+  "guide": {
+    "page": "Questions",
+    "slug": "questions",
+    "heading": "Prepare a room-by-room comfort brief",
+    "introduction": "Choose the rooms and times where the difference is easiest to notice, then describe one normal day.",
+    "style": "guide-qa",
+    "items": [
+      {
+        "id": "walk-us-through-one-day",
+        "heading": "Walk us through one day",
+        "body": "Note when a room feels stuffy and whether the door is usually open or closed."
+      },
+      {
+        "id": "start-with-what-can-be-measured",
+        "heading": "Start with what can be measured",
+        "body": "We document the observations behind each suggested adjustment."
+      },
+      {
+        "id": "compare-two-rooms",
+        "heading": "Compare two rooms",
+        "body": "Tell us which room feels comfortable at the same time as the problem room and how each space is used."
+      }
+    ]
+  },
+  "booking_action": "Request an airflow visit",
+  "booking_nav": "Request a visit",
+  "paper": "#ecf8ee",
+  "ink": "#143c30"
+}
